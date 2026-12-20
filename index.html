@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Simulado UPA para Agente de Trânsito — Concurso Público nº 001/2026 da Prefeitura Municipal de Orós - CE. Aplicação estática mobile-first com prova real de Icó/2025 e banco inédito.">
+  <title>Simulado UPA — Agente de Trânsito (Orós - CE)</title>
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Cabeçalho superior -->
+    <header class="topbar" id="topbar">
+      <div class="topbar-inner">
+        <button type="button" class="brand-btn" id="btn-home-brand" aria-label="Voltar ao início">
+          <span class="brand-mark" aria-hidden="true">UPA</span>
+          <span class="brand-text">
+            <strong>Simulado Orós 2026</strong>
+            <small>Agente de Trânsito (AGT)</small>
+          </span>
+        </button>
+
+        <div class="topbar-actions" id="topbar-quiz-info" hidden>
+          <span class="pill-progress" id="quiz-progress-label">Q01 / 30</span>
+          <span class="pill-timer" id="quiz-timer" hidden aria-live="polite">03:00:00</span>
+          <button type="button" class="btn-icon-ghost" id="btn-toggle-map" aria-label="Abrir grade de questões" title="Navegar pelas questões">
+            <span aria-hidden="true">▦</span>
+            <span class="btn-label-desktop">Questões</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Estado de carregamento inicial / erro -->
+    <main class="main-container">
+      <section id="view-loading" class="view-section card-center">
+        <div class="spinner" aria-hidden="true"></div>
+        <p id="loading-message">Carregando banco de questões...</p>
+      </section>
+
+      <!-- VIEW: HOME -->
+      <section id="view-home" class="view-section" hidden>
+        <!-- Hero + Contagem regressiva -->
+        <div class="hero-card">
+          <div class="hero-content">
+            <p class="hero-eyebrow">Concurso Público nº 001/2026 • Prefeitura de Orós - CE</p>
+            <h1 class="hero-title">Olá, Ceiça! Vamos conquistar essa vaga.</h1>
+            <p class="hero-subtitle">
+              Etapa única (100% Prova Objetiva): <strong>30 questões</strong>, <strong>3 horas</strong>,
+              mínimo de <strong>18 acertos (57,6 pts)</strong> na escala até 96,0 pontos.
+            </p>
+          </div>
+          <div class="countdown-box" aria-live="polite">
+            <span class="countdown-number" id="countdown-days">--</span>
+            <span class="countdown-label" id="countdown-label">dias para 27/12/2026</span>
+            <span class="countdown-sub" id="cartao-inscricao-note">Cartão de inscrição: 23/12/2026</span>
+          </div>
+        </div>
+
+        <!-- Banner de retomada de sessão ativa -->
+        <div id="resume-banner" class="resume-banner" hidden>
+          <div>
+            <strong id="resume-title">Você tem um simulado em andamento</strong>
+            <p id="resume-meta" class="muted-small"></p>
+          </div>
+          <div class="resume-actions">
+            <button type="button" class="btn btn-primary btn-sm" id="btn-resume-session">Continuar</button>
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-discard-session">Descartar</button>
+          </div>
+        </div>
+
+        <!-- Cards dos Modos -->
+        <div class="section-heading">
+          <h2>Escolha como estudar hoje</h2>
+          <p class="muted-small" id="bank-summary-label">Banco carregado: 120 questões no padrão UPA</p>
+        </div>
+
+        <div class="modes-grid">
+          <article class="mode-card mode-primary">
+            <div class="mode-badge">Simulação Oficial</div>
+            <h3>Prova Real — Inédita Orós/UPA</h3>
+            <p>30 questões sorteadas no formato exato da banca: 10 Português (1 único texto-base), 10 Gerais (com foco em Orós, Ceará e atualidades) e 10 Específicas. Cronômetro de 3h e nota só ao finalizar.</p>
+            <button type="button" class="btn btn-primary btn-block" id="btn-start-prova-oros">Iniciar Prova Real (3h)</button>
+          </article>
+
+          <article class="mode-card mode-secondary">
+            <div class="mode-badge badge-slate">Prova de Referência</div>
+            <h3>Prova Real — Icó/CE (2025)</h3>
+            <p>As 30 questões reais da mesma banca e cargo (Q01 a Q30) com gabarito auditado, comentários e a pegadinha da Resolução CONTRAN 248/2007 vs. 926/2022.</p>
+            <button type="button" class="btn btn-secondary btn-block" id="btn-start-prova-ico">Fazer Prova de Icó (2025)</button>
+          </article>
+
+          <article class="mode-card">
+            <div class="mode-badge badge-teal">Estudo Direcionado</div>
+            <h3>Modo Treino Guiado</h3>
+            <p>Filtre por disciplina, assunto do edital ou formato (inclusive <em>Quantidade de proposições corretas</em>). Correção imediata com explicação detalhada.</p>
+            <button type="button" class="btn btn-outline btn-block" id="btn-open-treino">Configurar Treino</button>
+          </article>
+
+          <article class="mode-card mode-alert">
+            <div class="mode-badge badge-amber">Alerta da Banca</div>
+            <h3>Pegadinhas da Patativa</h3>
+            <p>Treino focado nas questões com comandos negativos (<code>INCORRETA</code>, <code>EXCETO</code>, <code>HOUVE FALHA</code>), normas revogadas e contagem de proposições.</p>
+            <button type="button" class="btn btn-amber btn-block" id="btn-start-pegadinhas">Treinar Pegadinhas</button>
+          </article>
+
+          <article class="mode-card mode-errors">
+            <div class="mode-badge badge-red">Revisão Inteligente</div>
+            <h3>Caderno de Erros <span class="count-chip" id="erros-count-chip">0</span></h3>
+            <p>As questões que você erra são salvas automaticamente aqui para revisão. Ao acertá-las no Caderno de Erros, elas saem da lista.</p>
+            <button type="button" class="btn btn-outline-danger btn-block" id="btn-start-erros">Revisar Erros</button>
+          </article>
+        </div>
+
+        <!-- Estatísticas e histórico -->
+        <div class="stats-panel" id="home-stats-panel">
+          <div class="stats-header">
+            <h2>Seu Progresso</h2>
+            <div class="backup-actions">
+              <button type="button" class="btn btn-ghost btn-xs" id="btn-export-data">Exportar (.json)</button>
+              <label class="btn btn-ghost btn-xs file-label">
+                Importar (.json)
+                <input type="file" id="input-import-data" accept="application/json,.json" hidden>
+              </label>
+            </div>
+          </div>
+          <div class="stats-kpis">
+            <div class="kpi">
+              <span class="kpi-val" id="kpi-simulados">0</span>
+              <span class="kpi-lbl">Provas/treinos concluídos</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" id="kpi-melhor-nota">—</span>
+              <span class="kpi-lbl">Melhor nota (máx. 96,0)</span>
+            </div>
+            <div class="kpi">
+              <span class="kpi-val" id="kpi-erros">0</span>
+              <span class="kpi-lbl">Pendentes no Caderno</span>
+            </div>
+          </div>
+          <div id="recent-history" class="history-list"></div>
+        </div>
+
+        <!-- Checklist oficial do Dia da Prova -->
+        <details class="checklist-card">
+          <summary>Checklist do Dia da Prova — 27/12/2026 (Edital nº 001/2026 e Aditivo III)</summary>
+          <ul class="checklist-items">
+            <li><strong>23/12/2026:</strong> Baixar e conferir o Cartão de Inscrição (local e horário exatos da prova).</li>
+            <li><strong>Documento oficial com foto:</strong> Levar original (RG, CNH, etc.) dentro do prazo de legibilidade.</li>
+            <li><strong>Caneta esferográfica:</strong> Tinta azul ou preta, fabricada em material transparente.</li>
+            <li><strong>Regras de tempo:</strong> Duração total de <strong>3 horas</strong>; permanência mínima em sala conforme edital antes da entrega e janela final para levar o caderno.</li>
+            <li><strong>Ordem de desempate:</strong> 1º Conhecimentos Específicos → 2º Língua Portuguesa → 3º Idade.</li>
+          </ul>
+        </details>
+      </section>
+
+      <!-- VIEW: CONFIGURAR TREINO -->
+      <section id="view-config-treino" class="view-section" hidden>
+        <div class="panel-card">
+          <div class="panel-head">
+            <button type="button" class="btn btn-ghost btn-sm" id="btn-back-from-config">← Voltar</button>
+            <h2>Configurar Modo Treino</h2>
+          </div>
+
+          <form id="form-treino" class="treino-form">
+            <div class="form-group">
+              <label for="filtro-disciplina">Disciplina</label>
+              <select id="filtro-disciplina">
+                <option value="todas">Todas as disciplinas</option>
+                <option value="Língua Portuguesa">Língua Portuguesa</option>
+                <option value="Conhecimentos Gerais">Conhecimentos Gerais</option>
+                <option value="Conhecimentos Específicos">Conhecimentos Específicos</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filtro-assunto">Assunto do edital</label>
+              <select id="filtro-assunto">
+                <option value="todos">Todos os assuntos</option>
+              </select>
+            </div>
+
+            <div class="form-group">
+              <label for="filtro-formato">Formato da questão (padrão UPA)</label>
+              <select id="filtro-formato">
+                <option value="todos">Todos os formatos</option>
+                <option value="quantidade_corretas">Quantidade de proposições corretas (armadilha UPA)</option>
+                <option value="proposicoes_romanas">Proposições romanas (I, II, III, IV)</option>
+                <option value="verdadeiro_falso">Verdadeiro ou Falso (V / F)</option>
+                <option value="direta">Direta / Estudo de caso</option>
+              </select>
+            </div>
+
+            <label class="checkbox-row">
+              <input type="checkbox" id="filtro-pegadinhas">
+              <span>Apenas questões marcadas como <strong>Pegadinha da Patativa</strong></span>
+            </label>
+
+            <div class="treino-count-bar">
+              <span id="treino-matching-count">0 questões encontradas</span>
+              <button type="submit" class="btn btn-primary" id="btn-confirm-treino">Começar Treino</button>
+            </div>
+          </form>
+        </div>
+      </section>
+
+      <!-- VIEW: QUIZ -->
+      <section id="view-quiz" class="view-section" hidden>
+        <div class="quiz-layout">
+          <div class="quiz-main">
+            <!-- Barra superior da questão -->
+            <div class="question-meta-bar">
+              <div class="meta-chips">
+                <span class="chip chip-disc" id="q-disciplina">Disciplina</span>
+                <span class="chip chip-assunto" id="q-assunto">Assunto</span>
+                <span class="chip chip-origin" id="q-origem">Origem</span>
+                <span class="chip chip-alert" id="q-alerta-banca" hidden>⚠ Pegadinha da Banca</span>
+                <span class="chip chip-format" id="q-formato-badge" hidden></span>
+              </div>
+              <div class="meta-actions">
+                <button type="button" class="btn btn-outline btn-sm" id="btn-open-texto" hidden>
+                  📄 Ler Texto de Apoio
+                </button>
+                <button type="button" class="btn btn-ghost btn-sm" id="btn-flag-review" title="Marcar para revisar depois">
+                  ☆ Revisar depois
+                </button>
+              </div>
+            </div>
+
+            <!-- Cartão da questão -->
+            <article class="question-card" id="question-card">
+              <div class="question-number-line">
+                <span class="q-num" id="q-numero-label">Questão 01</span>
+                <span class="q-id muted-small" id="q-id-label"></span>
+              </div>
+
+              <p class="question-enunciado" id="q-enunciado"></p>
+
+              <!-- Figura condicional com Lightbox/Zoom -->
+              <figure class="question-figure" id="q-figure" hidden>
+                <button type="button" class="figure-zoom-btn" id="btn-zoom-image" aria-label="Ampliar imagem">
+                  <img id="q-img" src="" alt="" loading="lazy">
+                  <span class="zoom-hint">Toque para ampliar</span>
+                </button>
+                <figcaption id="q-img-caption"></figcaption>
+              </figure>
+
+              <!-- Itens de julgamento (V/F, romanas ou quantidade_corretas) -->
+              <ul class="itens-julgamento" id="q-itens" hidden></ul>
+
+              <p class="question-comando" id="q-comando"></p>
+
+              <!-- Alternativas -->
+              <div class="alternativas-list" id="q-alternativas" role="radiogroup" aria-label="Alternativas da questão"></div>
+
+              <!-- Comentário imediato (Modo Treino / Pegadinhas / Erros) -->
+              <div class="feedback-box" id="q-feedback" hidden aria-live="polite">
+                <div class="feedback-title" id="q-feedback-title"></div>
+                <p class="feedback-text" id="q-feedback-text"></p>
+              </div>
+            </article>
+
+            <!-- Navegação inferior -->
+            <div class="quiz-nav-bar">
+              <button type="button" class="btn btn-outline" id="btn-prev-q">← Anterior</button>
+              <button type="button" class="btn btn-ghost" id="btn-exit-quiz">Sair</button>
+              <button type="button" class="btn btn-primary" id="btn-next-q">Próxima →</button>
+              <button type="button" class="btn btn-success" id="btn-finish-quiz" hidden>Finalizar</button>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- VIEW: RESULTADO -->
+      <section id="view-resultado" class="view-section" hidden>
+        <div class="result-hero" id="result-hero">
+          <span class="status-stamp" id="res-status-stamp">APROVADA</span>
+          <h2 id="res-title">Resultado do Simulado</h2>
+          <div class="result-score-row">
+            <div class="score-main">
+              <strong id="res-nota">0,0</strong>
+              <span id="res-nota-max">/ 96,0 pontos</span>
+            </div>
+            <div class="score-side">
+              <div><strong id="res-acertos">0</strong> acertos</div>
+              <div><strong id="res-erros">0</strong> erros</div>
+              <div><strong id="res-branco">0</strong> em branco</div>
+              <div><strong id="res-percentual">0%</strong> de aproveitamento</div>
+            </div>
+          </div>
+          <p class="muted-small" id="res-corte-note"></p>
+        </div>
+
+        <!-- Desempenho na ordem oficial de desempate -->
+        <div class="panel-card">
+          <h3>Desempenho por Disciplina (Ordem dos Critérios de Desempate)</h3>
+          <div class="tiebreak-grid" id="res-disciplinas"></div>
+          <div class="result-cta-row">
+            <button type="button" class="btn btn-primary" id="btn-res-home">Voltar ao Início</button>
+            <button type="button" class="btn btn-outline-danger" id="btn-res-review-erros" hidden>Revisar Questões Erradas</button>
+          </div>
+        </div>
+
+        <!-- Revisão detalhada questão a questão -->
+        <div class="panel-card">
+          <div class="review-header">
+            <h3>Gabarito Comentado</h3>
+            <div class="filter-pills" id="res-filter-pills">
+              <button type="button" class="pill-btn active" data-filter="todas">Todas</button>
+              <button type="button" class="pill-btn" data-filter="erradas">Erradas</button>
+              <button type="button" class="pill-btn" data-filter="certas">Certas</button>
+              <button type="button" class="pill-btn" data-filter="pegadinhas">Pegadinhas</button>
+            </div>
+          </div>
+          <div id="res-review-list" class="review-list"></div>
+        </div>
+      </section>
+    </main>
+  </div>
+
+  <!-- MODAL: TEXTO DE APOIO (Língua Portuguesa) -->
+  <div class="modal-backdrop" id="modal-texto" hidden role="dialog" aria-modal="true" aria-labelledby="modal-texto-title">
+    <div class="modal-sheet modal-texto-sheet">
+      <div class="modal-header">
+        <div>
+          <span class="chip chip-disc">Texto de Apoio</span>
+          <h3 id="modal-texto-title">Título</h3>
+          <p class="muted-small" id="modal-texto-fonte"></p>
+        </div>
+        <div class="modal-header-controls">
+          <button type="button" class="btn btn-ghost btn-xs" id="btn-font-dec" aria-label="Diminuir fonte">A-</button>
+          <button type="button" class="btn btn-ghost btn-xs" id="btn-font-inc" aria-label="Aumentar fonte">A+</button>
+          <button type="button" class="btn-close" id="btn-close-texto" aria-label="Fechar texto">×</button>
+        </div>
+      </div>
+      <div class="modal-body texto-apoio-body" id="modal-texto-body"></div>
+    </div>
+  </div>
+
+  <!-- MODAL: LIGHTBOX DE IMAGEM / SVG -->
+  <div class="modal-backdrop modal-dark" id="modal-zoom" hidden role="dialog" aria-modal="true" aria-label="Imagem ampliada">
+    <div class="zoom-container">
+      <button type="button" class="btn-close btn-close-light" id="btn-close-zoom" aria-label="Fechar ampliação">×</button>
+      <img id="zoom-img" src="" alt="">
+      <p id="zoom-caption" class="zoom-caption"></p>
+    </div>
+  </div>
+
+  <!-- MODAL: GRADE DE QUESTÕES -->
+  <div class="modal-backdrop" id="modal-map" hidden role="dialog" aria-modal="true" aria-label="Grade de navegação das questões">
+    <div class="modal-sheet modal-map-sheet">
+      <div class="modal-header">
+        <h3>Navegar pelas Questões</h3>
+        <button type="button" class="btn-close" id="btn-close-map" aria-label="Fechar grade">×</button>
+      </div>
+      <div class="modal-body">
+        <div class="map-legend">
+          <span><i class="dot dot-current"></i> Atual</span>
+          <span><i class="dot dot-answered"></i> Respondida</span>
+          <span><i class="dot dot-flag"></i> Revisar</span>
+          <span><i class="dot dot-empty"></i> Em branco</span>
+        </div>
+        <div class="question-map-grid" id="question-map-grid"></div>
+      </div>
+    </div>
+  </div>
+
+  <div id="toast" class="toast" hidden aria-live="polite"></div>
+
+  <script type="module" src="./js/app.js"></script>
+</body>
+</html>

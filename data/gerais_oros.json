@@ -1,0 +1,758 @@
+[
+  {
+    "id": "UPA-OROS-CG-01",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História e formação político-administrativa de Orós - CE",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A história de Orós está profundamente vinculada às obras hídricas no leito do Rio Jaguaribe e ao seu processo de emancipação política na metade do século XX. Sobre a formação histórica e a divisão distrital do município de Orós, analise as afirmativas:",
+    "itens_julgamento": [
+      "I. Antes de se tornar município autônomo, Orós foi um povoado e distrito subordinado ao município de Icó.",
+      "II. A emancipação política que elevou Orós à categoria de município ocorreu por meio da Lei Estadual nº 3.338, de 15 de setembro de 1956, sendo o município oficialmente instalado em 1959.",
+      "III. Na sua formação inicial, Orós foi constituído apenas pelo distrito-sede, não possuindo outros distritos desmembrados de Icó.",
+      "IV. Atualmente, integram a divisão territorial do município distritos como Guassussê, Igarói, Palestina e Santarém."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e II, apenas.",
+      "b": "I, II e IV, apenas.",
+      "c": "II, III e IV, apenas.",
+      "d": "I, III e IV, apenas."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): I, II e IV. Orós nasceu como povoado e distrito subordinado a Icó (Decreto Estadual nº 1.156/1933) e foi emancipado pela Lei Estadual nº 3.338/1956 (sendo instalado em 25/03/1959). Na criação, já incluía os distritos de Guassussê e Igarói (além da sede), tornando a afirmativa III falsa. Posteriormente, foram agregados Palestina (1964) e Santarém (década de 1990).",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-02",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geografia e limites territoriais de Orós - CE",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/locais/mapa_oros_limites.svg",
+      "alt": "Mapa esquemático dos limites municipais de Orós no Centro-Sul do Ceará",
+      "legenda": "Esquema territorial de Orós-CE, destacando o Rio Jaguaribe, o Açude Orós e municípios limítrofes."
+    },
+    "enunciado": "Observe o mapa esquemático e considere a localização geográfica do município de Orós, situado na região Centro-Sul do estado do Ceará (Microrregião de Iguatu), com área aproximada de 576,5 km².",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que identifica corretamente TODOS os municípios que fazem limite direto com Orós:",
+    "alternativas": {
+      "a": "Jaguaribe (Norte), Icó (Leste e Sul), Iguatu e Quixelô (Oeste).",
+      "b": "Fortaleza (Norte), Sobral (Leste), Iguatu (Sul) e Crato (Oeste).",
+      "c": "Jaguaribe (Norte), Juazeiro do Norte (Leste), Icó (Sul) e Tauá (Oeste).",
+      "d": "Jaguaretama (Norte), Cedro (Leste), Quixeramobim (Sul) e Acopiara (Oeste)."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). De acordo com o IBGE, Orós limita-se ao Norte com Jaguaribe, a Leste e ao Sul com Icó, e a Oeste com Iguatu e Quixelô. As demais alternativas misturam municípios distantes (como Fortaleza, Sobral, Crato, Tauá, Juazeiro do Norte e Quixeramobim) que não compartilham divisa territorial com Orós.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-03",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Obras hídricas do Ceará — Açude Orós",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O município de Orós é nacionalmente conhecido por abrigar um dos maiores e mais simbólicos reservatórios de água do Nordeste brasileiro, cuja barragem foi erguida pelo Departamento Nacional de Obras Contra as Secas (DNOCS).",
+    "itens_julgamento": [],
+    "comando_final": "Sobre o Açude Orós, assinale a alternativa correta:",
+    "alternativas": {
+      "a": "Foi construído sobre o leito do Rio Salgado e é atualmente o maior reservatório do Ceará em volume acumulado.",
+      "b": "É uma barragem de terra construída no leito do Rio Jaguaribe, com capacidade aproximada de 2,1 bilhões de metros cúbicos, sendo o segundo maior reservatório do Ceará.",
+      "c": "Seu nome oficial presta homenagem a Getúlio Vargas, presidente responsável pela inauguração definitiva da obra em 1954.",
+      "d": "É um açude de pequeno porte voltado exclusivamente ao abastecimento urbano da sede de Orós, sem influência sobre o Vale do Jaguaribe."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): o Açude Orós represa as águas do Rio Jaguaribe, tem capacidade aproximada de 2,1 bilhões de m³ e ocupa o posto de segundo maior reservatório do Ceará (atrás apenas do Açude Castanhão). (a) erra o rio (é o Jaguaribe, não o Salgado) e o ranking (o maior é o Castanhão); (c) erra o homenageado (seu nome oficial é Açude Presidente Juscelino Kubitschek de Oliveira, inaugurado em 1961); (d) erra ao reduzir sua importância estratégica para todo o Vale do Jaguaribe.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-04",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História de Orós — Arrombamento do Açude em 1960",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um dos episódios mais marcantes da história de Orós e do Ceará ocorreu em 1960, durante a construção do Açude Orós. Analise as proposições abaixo:",
+    "itens_julgamento": [
+      "I. Em 26 de março de 1960, após chuvas intensas extraordinárias, ocorreu o arrombamento parcial da barragem ainda em obras, provocando grandes inundações ao longo do Vale do Jaguaribe.",
+      "II. Diante da emergência, o então presidente Juscelino Kubitschek deslocou-se ao Ceará, realizou sobrevoos de helicóptero para acompanhar os danos e determinou a reconstrução imediata da barragem.",
+      "III. Após o colapso de 1960, a obra foi definitivamente abandonada pelo governo federal, sendo retomada apenas nos anos 2000.",
+      "IV. O Açude Orós foi reconstruído e oficialmente inaugurado em 11 de janeiro de 1961, recebendo o nome oficial em homenagem ao presidente Juscelino Kubitschek."
+    ],
+    "comando_final": "Sobre as proposições acima, assinale a quantidade de itens CORRETOS:",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e IV (gabarito c). O arrombamento ocorreu em 26 de março de 1960 (I), levando JK a coordenar pessoalmente o apoio emergencial e determinar a reconstrução (II), culminando na inauguração em 11 de janeiro de 1961 (IV). Apenas a III é falsa, pois a obra não foi abandonada — foi imediatamente reconstruída e concluída em menos de um ano.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-05",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Aspectos físicos, bioma e economia de Orós - CE",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "As condições naturais e a presença do grande reservatório moldam o perfil socioeconômico de Orós. Sobre o clima, a vegetação e a economia do município, assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a afirmação que NÃO corresponde à realidade de Orós:",
+    "alternativas": {
+      "a": "Predomina no município o clima tropical quente semiárido, com estação chuvosa concentrada geralmente nos primeiros meses do ano.",
+      "b": "A vegetação nativa é marcada pela Caatinga, bioma típico do sertão nordestino, além de trechos de mata ciliar.",
+      "c": "A piscicultura, a agricultura irrigada e o setor de comércio e serviços desempenham papel relevante na economia local.",
+      "d": "A economia municipal apoia-se sobretudo na extração industrial de carvão mineral e na neve sazonal como atrativo turístico."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa INCORRETA é a (d). Orós está no semiárido cearense (clima quente o ano inteiro, sem neve) e não possui indústria de carvão mineral; suas bases econômicas são administração pública, comércio/serviços, agricultura (sequeiro e irrigada), pecuária e piscicultura estimulada pelo Açude Orós. As alternativas (a), (b) e (c) retratam fielmente o município.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-06",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Cultura e identidade de Orós - CE",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Além de sua relevância hídrica, o município de Orós projeta-se culturalmente em todo o Brasil por sua identidade sertaneja e por ser terra natal de um dos maiores nomes da Música Popular Brasileira (MPB).",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que apresenta corretamente o gentílico oficial do município e o artista nascido em Orós:",
+    "alternativas": {
+      "a": "Oroense — Raimundo Fagner.",
+      "b": "Orositano — Luiz Gonzaga.",
+      "c": "Oronense — Belchior.",
+      "d": "Orosense — Dominguinhos."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). Quem nasce em Orós é chamado de \"oroense\" (segundo o IBGE), e o município é reconhecido nacionalmente como terra natal do cantor e compositor Raimundo Fagner. Luiz Gonzaga era pernambucano (Exu), Belchior nasceu em Sobral (CE) e Dominguinhos era pernambucano (Garanhuns).",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-07",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Organização político-administrativa municipal",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "No âmbito da organização político-administrativa brasileira estabelecida pela Constituição Federal de 1988, aplicada ao município de Orós, analise as afirmativas:",
+    "itens_julgamento": [
+      "I. O município possui autonomia política, administrativa e financeira, regendo-se por sua própria Lei Orgânica.",
+      "II. O Poder Executivo municipal é exercido pelo Prefeito, auxiliado pelos Secretários Municipais, e o Poder Legislativo é exercido pela Câmara Municipal de Vereadores.",
+      "III. O município conta com um Poder Judiciário próprio e independente, subordinado diretamente ao Prefeito Municipal.",
+      "IV. Compete ao município legislar sobre assuntos de interesse local e organizar serviços públicos essenciais, incluindo ordenamento viário municipal."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e III, apenas.",
+      "b": "II e III, apenas.",
+      "c": "I, II e IV, apenas.",
+      "d": "I, II, III e IV."
+    },
+    "gabarito": "c",
+    "comentario": "Estão corretas I, II e IV (alternativa c). A afirmativa III é clássica pegadinha constitucional: NÃO existe Poder Judiciário municipal no Brasil (a Justiça Comum pertence à esfera estadual e federal, além das Justiças Especializadas). O município tem apenas Executivo (Prefeito) e Legislativo (Câmara de Vereadores).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-08",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Infraestrutura hídrica e integração no Ceará",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A segurança hídrica do Ceará contemporâneo articula grandes reservatórios e canais de integração com o Eixo Norte da Transposição do Rio São Francisco. Analise os itens abaixo:",
+    "itens_julgamento": [
+      "I. O Açude Castanhão é o maior reservatório de água do Ceará e integra o sistema de abastecimento do Vale do Jaguaribe e da Região Metropolitana de Fortaleza.",
+      "II. O Cinturão das Águas do Ceará (CAC) foi projetado para receber águas do Projeto de Integração do Rio São Francisco (a partir de Jati) e distribuí-las para bacias do interior do estado.",
+      "III. O Ramal do Salgado visa reforçar e acelerar o fluxo de águas da Transposição em direção ao Rio Jaguaribe e ao Castanhão.",
+      "IV. O Eixão das Águas é o sistema de transferência que leva água do Castanhão para abastecer a Região Metropolitana de Fortaleza e o Complexo do Pecém."
+    ],
+    "comando_final": "Quantas proposições acima estão CORRETAS?",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "d",
+    "comentario": "TODAS as 4 proposições estão corretas (gabarito d). O sistema hídrico integrado do Ceará combina o Castanhão (maior açude estadual), o CAC (captando águas do São Francisco em Jati), o Ramal do Salgado (encurtando o trajeto até o Jaguaribe/Castanhão) e o Eixão das Águas (suprimento da RMF e do Complexo Industrial e Portuário do Pecém).",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-09",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Economia contemporânea do Ceará — Hidrogênio Verde",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Nos últimos anos, o Ceará consolidou-se como protagonista nacional na chamada transição energética, atraindo bilhões em memorandos e projetos para a instalação de um Hub de Hidrogênio Verde (H2V) voltado à exportação.",
+    "itens_julgamento": [],
+    "comando_final": "Onde está concentrado o principal Hub de Hidrogênio Verde do estado do Ceará?",
+    "alternativas": {
+      "a": "No Polo Calçadista de Juazeiro do Norte.",
+      "b": "No Complexo Industrial e Portuário do Pecém (CIPP), vinculado à ZPE Ceará.",
+      "c": "Na Chapada da Ibiapaba, próximo ao Parque Nacional de Ubajara.",
+      "d": "Na Bacia Sedimentar do Araripe, em Santana do Cariri."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). O Hub de Hidrogênio Verde do Ceará está sediado no Complexo Industrial e Portuário do Pecém (CIPP), em São Gonçalo do Amarante/Caucaia, beneficiando-se da Zona de Processamento de Exportação (ZPE Ceará), da proximidade portuária com a Europa e da forte geração solar e eólica do estado.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-10",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Patrimônio cultural e literatura cearense",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A cultura popular do Ceará tem forte proteção institucional por meio de leis aprovadas na Assembleia Legislativa do Estado do Ceará (ALECE). Sobre esse patrimônio cultural imaterial e seus símbolos, assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a opção falsa:",
+    "alternativas": {
+      "a": "Antônio Gonçalves da Silva, o Patativa do Assaré, recebeu oficialmente o título estadual de Patrono da Cultura Popular Cearense.",
+      "b": "O pão de coco foi reconhecido oficialmente em abril de 2025 (Lei Estadual nº 19.230/2025) como bem de relevância histórica, cultural e imaterial do Ceará.",
+      "c": "Manifestações como o repente, a xilogravura e o forró integram a identidade artística e popular protegida e valorizada no Ceará.",
+      "d": "A poesia de cordel de Patativa do Assaré retratava exclusivamente cenários urbanos europeus, ignorando a seca e a vida do sertanejo."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa INCORRETA (gabarito d) distorce completamente a obra de Patativa do Assaré (1909–2002). O poeta nascido em Assaré é célebre justamente por retratar a vida sertaneja, a seca, a resistência popular e a crítica social do Nordeste brasileiro (ex.: \"A Triste Partida\", \"Vaca Estrela e Boi Fubá\"). As opções (a), (b) e (c) são fatos verificados.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-11",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Ceará — Abolição e Seca de 1932",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A história social do Ceará reúne episódios de pioneirismo libertário e momentos de grave drama humanitário. Julgue as afirmativas:",
+    "itens_julgamento": [
+      "I. O Ceará foi a primeira província brasileira a abolir a escravidão, em 25 de março de 1884, quatro anos antes da Lei Áurea, destacando-se a cidade de Redenção (antiga Vila do Acarape) e o jangadeiro Dragão do Mar.",
+      "II. Durante a seca de 1932, o governo implantou os chamados \"campos de concentração\" no Ceará — como o Campo do Patu, em Senador Pompeu — para conter e isolar retirantes que buscavam chegar à capital.",
+      "III. Os campos de concentração de 1932 no Ceará foram colônias de férias voluntárias com plena liberdade de locomoção e amplo atendimento hospitalar."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I apenas.",
+      "b": "I e II, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): I e II. Em 25/03/1884 o Ceará tornou-se a \"Terra da Luz\" ao abolir a escravidão antecipadamente (I). Em 1932, os chamados \"currais do governo\" ou campos de concentração (como o do Patu em Senador Pompeu, além de outros em Fortaleza, Ipu, Crato, Cariús e Quixeramobim) confinavam retirantes sob vigilância armada, fome e epidemias (II), o que torna a III totalmente falsa.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-12",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geografia física do Ceará",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Sobre o relevo, os domínios paisagísticos e as bacias hidrográficas do estado do Ceará, assinale a alternativa correta:",
+    "itens_julgamento": [],
+    "comando_final": "Escolha a afirmativa verdadeira:",
+    "alternativas": {
+      "a": "Todo o território cearense é formado por planícies alagadiças semelhantes ao Pantanal.",
+      "b": "A maior parte do território apresenta a Depressão Sertaneja, mas também existem serras e planaltos úmidos/subúmidos, como Baturité, Ibiapaba e Chapada do Araripe.",
+      "c": "O Rio Jaguaribe é um rio exclusivamente subterrâneo, sem influência na drenagem superficial do estado.",
+      "d": "O Ceará não possui faixa litorânea nem áreas de manguezal."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Embora predomine a Depressão Sertaneja semiárida, o Ceará exibe importante diversidade de relevo com enclaves úmidos em altitudes elevadas (Serras de Baturité, Uruburetama, Ibiapaba e Chapada do Araripe). (a) e (d) são absurdas geograficamente (o Ceará tem 573 km de litoral e manguezais); (c) erra porque o Rio Jaguaribe é o maior rio superficial genuinamente cearense.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-13",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Brasil — Mudanças na jornada de trabalho (Dezembro/2026)",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um dos temas trabalhistas mais debatidos no Brasil em 2026 entrou em fase oficial de transição em 16 de dezembro de 2026, alterando regras ligadas à chamada \"escala 6x1\". Avalie as proposições:",
+    "itens_julgamento": [
+      "I. A primeira etapa da transição reduziu a jornada semanal máxima de 44 horas para 42 horas semanais.",
+      "II. A mudança garantiu formalmente um segundo dia de descanso semanal remunerado, consolidando a transição para o modelo 5x2 sem redução salarial.",
+      "III. O cronograma constitucional prevê a redução definitiva da jornada semanal máxima para 40 horas a partir de dezembro de 2027.",
+      "IV. A reforma determinou a redução proporcional do salário mínimo para trabalhadores que passarem a cumprir jornada inferior a 44 horas semanais."
+    ],
+    "comando_final": "Assinale a quantidade de proposições CORRETAS:",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e III (gabarito c). Em 16/12/2026 iniciou-se a transição com redução de 44h para 42h semanais (I) e garantia de 2 dias de descanso remunerado/modelo 5x2 sem corte salarial (II), com etapa final de 40h prevista para dezembro de 2027 (III). A IV é falsa porque a transição assegura expressamente a irredutibilidade salarial.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-14",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades e Clima — Super El Niño (Dezembro/2026)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Na segunda quinzena de dezembro de 2026, órgãos meteorológicos nacionais e internacionais emitiram alertas severos sobre o ápice de um episódio de \"Super El Niño\" no início do verão no Hemisfério Sul.",
+    "itens_julgamento": [],
+    "comando_final": "Qual fenômeno oceânico origina o El Niño e quais são seus efeitos típicos mais observados no Brasil?",
+    "alternativas": {
+      "a": "Resfriamento das águas do Oceano Atlântico Sul, provocando neve intensa no Nordeste e seca severa no Sul.",
+      "b": "Aquecimento anômalo das águas superficiais do Oceano Pacífico Equatorial, tendendo a gerar excesso de chuvas no Sul, ondas de calor no Centro-Sul e déficit de chuvas/risco de seca no Norte e Nordeste.",
+      "c": "Congelamento das correntes marinhas do Oceano Índico, uniformizando as chuvas em todo o território brasileiro.",
+      "d": "Derretimento instantâneo da Cordilheira dos Andes, elevando as temperaturas apenas na Região Norte."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). O El Niño caracteriza-se pelo aquecimento anormal das águas do Oceano Pacífico Equatorial (o oposto da La Niña, que é o resfriamento). No Brasil, episódios intensos como o de dezembro de 2026 tendem a provocar chuvas acima da média e risco de enchentes no Sul, ondas de calor extremo no Centro-Sul e redução das chuvas (risco de estiagem/queimadas) em partes do Norte e do Nordeste.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-15",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Brasil — Cacique Raoni Metuktire (Dezembro/2026)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em 14 de dezembro de 2026, o Brasil decretou luto oficial de três dias em razão do falecimento, aos 94 anos, de uma das maiores lideranças indígenas da história contemporânea, reconhecida mundialmente por sua defesa da Amazônia e dos povos originários.",
+    "itens_julgamento": [],
+    "comando_final": "Trata-se do líder do povo Mebêngôkre-Kayapó:",
+    "alternativas": {
+      "a": "Ailton Krenak.",
+      "b": "Davi Kopenawa.",
+      "c": "Cacique Raoni Metuktire.",
+      "d": "Mário Juruna."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Cacique Raoni Metuktire, falecido em 14 de dezembro de 2026 aos 94 anos em Mato Grosso, ícone internacional da luta socioambiental e dos direitos indígenas do povo Mebêngôkre-Kayapó. Mário Juruna (primeiro deputado federal indígena, povo Xavante) faleceu em 2002; Ailton Krenak e Davi Kopenawa são lideranças indígenas contemporâneas de grande projeção intelectual e ambiental.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-16",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Política e Economia — Orçamento 2027 (Dezembro/2026)",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A votação do Orçamento da União para 2027 no Congresso Nacional, em dezembro de 2026, provocou intenso debate entre os Poderes Executivo e Legislativo e especialistas em finanças públicas. Avalie as afirmações:",
+    "itens_julgamento": [
+      "I. A Lei Orçamentária Anual (LOA) de 2027 reservou um volume recorde aproximado de R$ 68,7 bilhões para emendas parlamentares, acima do valor inicialmente proposto pelo governo.",
+      "II. O debate econômico destacou a tensão entre o crescimento das emendas parlamentares e as regras de ajuste fiscal voltadas ao limite de crescimento real das despesas públicas.",
+      "III. A Constituição brasileira determina que o orçamento federal é elaborado integralmente pelo Supremo Tribunal Federal, sem participação do Congresso Nacional."
+    ],
+    "comando_final": "Assinale a quantidade de proposições CORRETAS:",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "Nenhuma proposição está correta."
+    },
+    "gabarito": "b",
+    "comentario": "Exatamente 2 proposições estão corretas: I e II (gabarito b). Em dezembro de 2026, o Congresso aprovou o Orçamento de 2027 com R$ 68,7 bilhões em emendas parlamentares (recorde histórico desde 2014), intensificando o debate sobre equilíbrio fiscal. A III é falsa porque a iniciativa da LOA cabe ao Poder Executivo e sua apreciação/votação cabe ao Congresso Nacional.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-17",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Meio Ambiente — COP30 em Belém e presidência em 2026",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O Brasil assumiu protagonismo central na agenda climática internacional entre 2025 e 2026. Sobre a COP30 e seus desdobramentos, julgue as proposições:",
+    "itens_julgamento": [
+      "I. Realizada em novembro de 2025 em Belém (PA), a COP30 foi a primeira Conferência das Nações Unidas sobre Mudanças Climáticas sediada na Amazônia.",
+      "II. Entre os temas centrais estiveram a transição energética justa, metas contra o desmatamento, bioeconomia e financiamento climático para países em desenvolvimento.",
+      "III. Ao longo de 2026, o Brasil deu continuidade às negociações globais exercendo a presidência da conferência na condução dos encaminhamentos pós-Belém.",
+      "IV. A COP30 aprovou o fim imediato de qualquer uso de energia solar e eólica por considerá-las mais poluentes que o carvão."
+    ],
+    "comando_final": "Quantas afirmações estão CORRETAS?",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e III (gabarito c). Belém recebeu em novembro de 2025 a primeira COP amazônica (I), com foco em transição energética, financiamento climático e bioeconomia (II), e o Brasil manteve a liderança diplomática durante 2026 (III). A IV é obviamente falsa: solar e eólica são fontes renováveis limpas incentivadas pela agenda climática.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-18",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Cultura — Cinema brasileiro no Oscar (2025–2027)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O cinema brasileiro viveu entre 2025 e 2026 uma projeção internacional histórica na premiação do Oscar, combinando conquistas inéditas e forte presença do audiovisual nordestino.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa correta sobre os filmes brasileiros em destaque nesse período:",
+    "alternativas": {
+      "a": "\"Ainda Estou Aqui\", dirigido por Walter Salles, conquistou o inédito Oscar de Melhor Filme Internacional para o Brasil; \"O Agente Secreto\", de Kleber Mendonça Filho, recebeu quatro indicações na edição seguinte; e \"Feito Pipa\", do diretor cearense Allan Deberton, foi escolhido representante brasileiro para a disputa do Oscar 2027.",
+      "b": "\"Cidade de Deus\" venceu o Oscar de Melhor Filme Internacional em 2025 e foi seguido pela vitória de \"Central do Brasil\" em 2026.",
+      "c": "Nenhum filme brasileiro foi indicado a categorias principais ou de atuação no Oscar após 1999.",
+      "d": "\"O Agente Secreto\" foi um longa-metragem dinamarquês sem participação de atores ou diretores brasileiros."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). Em 2025, \"Ainda Estou Aqui\" (Walter Salles / Fernanda Torres) conquistou o primeiro Oscar de Melhor Filme Internacional da história do Brasil. Na edição seguinte, \"O Agente Secreto\" (Kleber Mendonça Filho / Wagner Moura) ampliou o destaque com 4 indicações. Para o Oscar 2027, o representante oficial escolhido pelo Brasil foi o filme cearense \"Feito Pipa\" (Allan Deberton), embora não tenha avançado à pré-lista (shortlist) divulgada em dezembro de 2026.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-19",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geopolítica — BRICS e Sul Global",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O bloco BRICS consolidou-se nos últimos anos como um dos principais fóruns de cooperação econômica e política do chamado Sul Global. Sobre sua composição e pautas recentes, assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a opção que traz afirmação falsa sobre o BRICS:",
+    "alternativas": {
+      "a": "Brasil, Rússia, Índia, China e África do Sul formam o núcleo histórico do bloco, que passou por expansão com novos membros plenos.",
+      "b": "A categoria de \"países parceiros\" foi adotada na Cúpula de Kazan (2024) para ampliar a rede de cooperação sem exigir adesão plena imediata.",
+      "c": "Entre as pautas recorrentes estão a reforma das instituições financeiras internacionais (como FMI e Banco Mundial) e o incentivo ao comércio em moedas locais.",
+      "d": "O BRICS constitui uma aliança militar defensiva vinculada diretamente ao artigo 5º da OTAN, liderada pelos Estados Unidos."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa INCORRETA (gabarito d) confunde o BRICS com a OTAN (aliança militar ocidental liderada pelos EUA). O BRICS é um fórum de cooperação econômica, financeira e diplomática do Sul Global — não uma aliança militar — e reúne países como Brasil, Rússia, Índia, China, África do Sul e novos membros/parceiros.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-20",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Sociedade e Tecnologia — IA e LGPD no Brasil",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O avanço acelerado da Inteligência Artificial (IA) generativa e da digitalização de serviços públicos trouxe debates éticos e jurídicos relevantes no Brasil. Sobre o tema, assinale a alternativa correta:",
+    "itens_julgamento": [],
+    "comando_final": "Identifique a assertiva verdadeira:",
+    "alternativas": {
+      "a": "A Lei Geral de Proteção de Dados Pessoais (LGPD — Lei nº 13.709/2018) aplica-se apenas a empresas estrangeiras, estando os órgãos públicos brasileiros dispensados de respeitá-la.",
+      "b": "Os chamados \"deepfakes\" são exclusivamente filtros recreativos incapazes de produzir desinformação ou fraudes.",
+      "c": "O tratamento de dados pessoais deve observar princípios como finalidade, necessidade, transparência e segurança, protegendo direitos fundamentais de privacidade.",
+      "d": "A IA generativa nunca produz informações incorretas ou vieses, tornando desnecessária qualquer verificação humana."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c). A LGPD (Lei nº 13.709/2018) estabelece os princípios de finalidade, adequação, necessidade, transparência e segurança, obrigando tanto o setor privado quanto órgãos públicos (a é falsa). Deepfakes podem ser usados para golpes e desinformação (b é falsa) e sistemas de IA podem gerar \"alucinações\" e vieses, exigindo supervisão humana (d é falsa).",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-21",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Saúde Pública — PNI e cobertura vacinal",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O Programa Nacional de Imunizações (PNI) do Brasil é referência mundial em saúde pública, mas enfrenta o desafio de manter altas coberturas vacinais contra doenças preveníveis. Analise as afirmativas:",
+    "itens_julgamento": [
+      "I. A queda nas taxas de vacinação infantil eleva o risco de reintrodução de doenças já controladas ou eliminadas, como o sarampo e a poliomielite.",
+      "II. A vacina tríplice bacteriana (DTP) protege contra difteria, tétano e coqueluche.",
+      "III. A imunização coletiva protege apenas a pessoa vacinada, não exercendo qualquer influência na redução da circulação de vírus e bactérias na comunidade."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e II, apenas.",
+      "b": "I e III, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): I e II. Baixas coberturas vacinais reabrem espaço para surtos de sarampo e risco de retorno da poliomielite (I), e a DTP imuniza contra difteria, tétano e coqueluche (II). A III é falsa porque altas taxas de vacinação geram proteção indireta (\"imunidade coletiva\"), diminuindo a circulação do agente infeccioso.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-22",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Políticas Públicas — Segurança Viária e PNATRANS",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em alinhamento com a Segunda Década de Ação pela Segurança no Trânsito da ONU (2021–2030), o Brasil instituiu uma política estratégica de longo prazo com meta de reduzir pela metade o índice de mortes no trânsito.",
+    "itens_julgamento": [],
+    "comando_final": "Qual é o nome dessa política pública nacional prevista no próprio Código de Trânsito Brasileiro?",
+    "alternativas": {
+      "a": "Plano Nacional de Ferrovias Regionais (PNFR).",
+      "b": "Plano Nacional de Redução de Mortes e Lesões no Trânsito (PNATRANS).",
+      "c": "Programa Nacional de Expansão Portuária (PNEP).",
+      "d": "Sistema Único de Mobilidade Aérea (SUMA)."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): PNATRANS (criado pela Lei nº 13.614/2018 e atualizado pela Lei nº 14.071/2020), que estabelece metas de redução do índice de mortes por grupo de veículos e habitantes por meio de pilares como gestão segura, vias seguras, veículos seguros, educação e atendimento pós-sinistro. As demais siglas são fictícias/fora do escopo viário.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-23",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Brasil — Era Vargas e redemocratização",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A Era Vargas (1930–1945) e o retorno de Getúlio Vargas pelo voto popular (1951–1954) remodelaram o Estado, a economia e o quadro partidário brasileiro. Assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Identifique a afirmação falsa:",
+    "alternativas": {
+      "a": "Em 1943, foi promulgada a Consolidação das Leis do Trabalho (CLT), reunindo e sistematizando direitos trabalhistas urbanos.",
+      "b": "Durante o Estado Novo (1937–1945), o regime foi autoritário, com fechamento do Congresso Nacional e censura via Departamento de Imprensa e Propaganda (DIP).",
+      "c": "Na redemocratização de 1945, Getúlio Vargas fundou e apoiou-se na União Democrática Nacional (UDN), seu principal partido aliado contra o trabalhismo.",
+      "d": "No segundo governo Vargas (1951–1954), foi criada a Petrobras após a campanha nacionalista \"O Petróleo é Nosso\"."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa INCORRETA (gabarito c) é uma pegadinha clássica da UPA (semelhante à Q15 de Icó/2025). Vargas vinculou-se ao Partido Trabalhista Brasileiro (PTB) e teve base no Partido Social Democrático (PSD); já a UDN (União Democrática Nacional) foi o principal partido de OPOSIÇÃO a Getúlio Vargas.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-24",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Brasil — Colônia e Império",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Sobre grandes marcos da História do Brasil nos períodos Colonial e Imperial, analise as proposições:",
+    "itens_julgamento": [
+      "I. No período colonial, a economia açucareira concentrou-se no Nordeste entre os séculos XVI e XVII, enquanto o auge da mineração ocorreu em Minas Gerais, Goiás e Mato Grosso no século XVIII.",
+      "II. A Independência do Brasil foi proclamada em 7 de setembro de 1822, dando início ao Primeiro Reinado sob D. Pedro I.",
+      "III. A Constituição de 1824 estabeleceu quatro poderes no Império: Executivo, Legislativo, Judiciário e Poder Moderador.",
+      "IV. A Lei Áurea, assinada pela Princesa Isabel em 13 de maio de 1888, instaurou a República no Brasil e extinguiu imediatamente o Império."
+    ],
+    "comando_final": "Assinale a quantidade de proposições CORRETAS:",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e III (gabarito c). Apenas a IV está errada: a Lei Áurea (13/05/1888) extinguiu formalmente a escravidão no Brasil; a Proclamação da República ocorreu apenas no ano seguinte, em 15 de novembro de 1889.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-25",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Nordeste — República Velha",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A Primeira República (1889–1930) no Nordeste foi marcada por profundas desigualdades fundiárias, coronelismo e movimentos sociais e políticos de grande repercussão nacional.",
+    "itens_julgamento": [],
+    "comando_final": "Qual das alternativas associa corretamente um episódio histórico do Ceará nesse período ao seu principal líder religioso e político?",
+    "alternativas": {
+      "a": "Guerra de Canudos (Bahia) — Frei Caneca.",
+      "b": "Sedição de Juazeiro (1914, Ceará) — Padre Cícero Romão Batista e Floro Bartolomeu.",
+      "c": "Revolta da Vacina (Ceará) — Oswaldo Cruz.",
+      "d": "Guerra do Contestado (Ceará) — Bento Gonçalves."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): a Sedição de Juazeiro (1914) ocorreu no Ceará no contexto da \"Política das Salvações\", opondo o governo estadual de Franco Rabelo às forças lideradas politicamente por Floro Bartolomeu sob a liderança espiritual de Padre Cícero. Canudos (BA) foi liderada por Antônio Conselheiro (Frei Caneca é de 1824); a Revolta da Vacina ocorreu no Rio de Janeiro (1904); o Contestado ocorreu entre PR e SC (Bento Gonçalves é da Revolução Farroupilha/RS).",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-26",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geopolítica — Organismos Internacionais",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Após a Segunda Guerra Mundial (1939–1945), foram criados organismos internacionais destinados a promover a paz, a segurança coletiva e a cooperação econômica. Assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a opção falsa:",
+    "alternativas": {
+      "a": "A Organização das Nações Unidas (ONU) foi criada em 1945 e conta com um Conselho de Segurança formado por 5 membros permanentes com poder de veto (EUA, Rússia, China, França e Reino Unido).",
+      "b": "A Organização do Tratado do Atlântico Norte (OTAN) é uma aliança militar criada no contexto da Guerra Fria, cujo princípio central é a defesa coletiva entre seus membros.",
+      "c": "O Mercosul é um bloco de integração regional sul-americano criado pelo Tratado de Assunção em 1991.",
+      "d": "O Brasil ocupa desde 1945 um assento permanente com poder de veto no Conselho de Segurança da ONU."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa INCORRETA (gabarito d) refere-se a um pleito histórico brasileiro ainda não atendido: o Brasil participa frequentemente do Conselho de Segurança apenas como membro NÃO permanente (rotativo, eleito por 2 anos), sem poder de veto. Os 5 permanentes com veto são EUA, Rússia, China, França e Reino Unido.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-27",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Cidadania e Constituição Federal de 1988",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A Constituição Federal de 1988 ficou conhecida como \"Constituição Cidadã\". Marque (V) para verdadeiro ou (F) para falso:",
+    "itens_julgamento": [
+      "( ) A República Federativa do Brasil adota a forma federativa de Estado, composta pela União, Estados, Distrito Federal e Municípios, todos autônomos.",
+      "( ) A Constituição de 1988 restabeleceu o voto direto para Presidente da República e garantiu o voto facultativo para analfabetos, jovens de 16 e 17 anos e maiores de 70 anos.",
+      "( ) A Constituição de 1988 criou o Sistema Único de Saúde (SUS), fundamentado na universalidade, integralidade e equidade.",
+      "( ) A Constituição de 1988 extinguiu os direitos trabalhistas urbanos e proibiu a existência de partidos políticos."
+    ],
+    "comando_final": "A sequência correta é:",
+    "alternativas": {
+      "a": "V - F - V - F.",
+      "b": "V - V - V - F.",
+      "c": "F - V - V - F.",
+      "d": "V - V - F - V."
+    },
+    "gabarito": "b",
+    "comentario": "A sequência correta é V - V - V - F (alternativa b). As três primeiras afirmações retratam pilares exatos da CF/88 (federalismo incluindo Municípios, regras eleitorais e criação do SUS). A quarta é totalmente falsa, pois a Carta de 1988 ampliou direitos sociais/trabalhistas (art. 7º) e consolidou o pluripartidarismo.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-28",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geografia do Brasil — Biomas brasileiros",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O Brasil abriga seis grandes biomas terrestres reconhecidos pelo IBGE, cada qual com características climáticas, vegetais e faunísticas específicas.",
+    "itens_julgamento": [],
+    "comando_final": "Qual bioma brasileiro é o ÚNICO exclusivamente brasileiro e predomina em todo o interior do Ceará?",
+    "alternativas": {
+      "a": "Cerrado.",
+      "b": "Pampa.",
+      "c": "Caatinga.",
+      "d": "Pantanal."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): a Caatinga (\"mata branca\" em tupi) é o único bioma exclusivamente brasileiro, adaptado ao clima semiárido com plantas xerófilas e caducifólias (perda de folhas na estação seca), ocupando grande parte do Nordeste e quase todo o Ceará. O Cerrado também aparece em outros países (Paraguai/Bolívia), o Pampa estende-se por Uruguai/Argentina e o Pantanal estende-se por Bolívia/Paraguai.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-CG-29",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História Geral — Revolução Industrial, Guerra Fria e Globalização",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Analise as proposições abaixo sobre processos estruturais da História Contemporânea mundial:",
+    "itens_julgamento": [
+      "I. A Primeira Revolução Industrial iniciou-se na Inglaterra no século XVIII, marcada pela mecanização têxtil e pelo uso do carvão e da máquina a vapor.",
+      "II. A Guerra Fria caracterizou-se pela disputa geopolítica, ideológica e tecnológica entre Estados Unidos e União Soviética, sem enfrentamento militar direto em larga escala entre as duas potências.",
+      "III. A queda do Muro de Berlim (1989) tornou-se um dos principais símbolos do fim da polarização da Guerra Fria na Europa.",
+      "IV. A globalização contemporânea reduziu completamente o comércio internacional e encerrou o uso da internet nas transações financeiras."
+    ],
+    "comando_final": "Quantas afirmações estão CORRETAS?",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e III (gabarito c). Apenas a IV está errada, pois a globalização fez exatamente o oposto: intensificou o comércio global, a integração produtiva e a dependência de redes digitais e da internet.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-CG-30",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Demografia e urbanização do Brasil (IBGE)",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Os dados do Censo Demográfico e das projeções recentes do IBGE revelam transformações profundas na estrutura populacional do Brasil. Avalie os itens:",
+    "itens_julgamento": [
+      "I. O Brasil passa por um processo acelerado de envelhecimento populacional, com aumento da proporção de idosos e queda da taxa de fecundidade.",
+      "II. A maior parte da população brasileira reside atualmente em áreas urbanas, resultado do êxodo rural intensificado a partir da segunda metade do século XX.",
+      "III. A expectativa de vida ao nascer no Brasil aumentou significativamente desde a década de 1940, impulsionada por avanços em saneamento, vacinação e atenção à saúde.",
+      "IV. A transição demográfica brasileira caracteriza-se por uma explosão atual da natalidade, mantendo pirâmide etária de base muito larga idêntica à de 1950."
+    ],
+    "comando_final": "Assinale a quantidade de proposições CORRETAS:",
+    "alternativas": {
+      "a": "1 proposição está correta.",
+      "b": "2 proposições estão corretas.",
+      "c": "3 proposições estão corretas.",
+      "d": "4 proposições estão corretas."
+    },
+    "gabarito": "c",
+    "comentario": "Exatamente 3 proposições estão corretas: I, II e III (gabarito c). O Brasil envelhece rapidamente (I), é majoritariamente urbano — mais de 85% em cidades (II) — e elevou a expectativa de vida ao nascer nas últimas décadas (III). A IV é falsa porque a taxa de fecundidade caiu abaixo do nível de reposição (base da pirâmide etária está se estreitando, não se alargando).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  }
+]

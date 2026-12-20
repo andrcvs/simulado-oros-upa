@@ -1,0 +1,748 @@
+[
+  {
+    "id": "UPA-OROS-ES-01",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Normas de circulação e preferência",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/croquis/cruzamento_sem_sinalizacao.svg",
+      "alt": "Croqui de cruzamento urbano sem sinalização com veículos A e B",
+      "legenda": "Esquema viário: cruzamento sem semáforo e sem placas (Art. 29, III, do CTB)."
+    },
+    "enunciado": "Durante uma ronda de fiscalização em bairro residencial de Orós, o agente de trânsito observa um cruzamento perpendicular entre duas vias urbanas de mesma hierarquia, sem semáforo, sem placas e sem rotatória, conforme o croqui acima. O veículo A trafega no sentido Sul–Norte e o veículo B aproxima-se no sentido Leste–Oeste (à direita do condutor de A).",
+    "itens_julgamento": [],
+    "comando_final": "De acordo com o art. 29, inciso III, alínea \"c\", do Código de Trânsito Brasileiro (CTB), de quem é a preferência de passagem?",
+    "alternativas": {
+      "a": "Do veículo A, por estar trafegando em linha reta no sentido Sul–Norte.",
+      "b": "Do veículo B, por vir pela direita do condutor do veículo A.",
+      "c": "Do veículo que apresentar maior porte ou maior velocidade ao se aproximar do cruzamento.",
+      "d": "De nenhum dos dois, devendo ambos dar ré simultaneamente até a esquina anterior."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Segundo o art. 29, III, do CTB, quando veículos se aproximam de local NÃO sinalizado, tem preferência: 1º) quem circula em rodovia (no fluxo); 2º) quem já circula em rotatória; 3º) nos demais casos, aquele que vier pela DIREITA do condutor. Como B vem pela direita de A, B tem preferência.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-02",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Preferência em rotatória",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/croquis/rotatoria_preferencia.svg",
+      "alt": "Croqui de rotatória urbana com veículo A já circulando no anel e veículo B ingressando",
+      "legenda": "Esquema de rotatória: veículo A já circula no anel e veículo B deseja ingressar."
+    },
+    "enunciado": "Um condutor recém-habilitado alega, após quase provocar uma colisão em uma rotatória sem semáforo, que teria preferência de passagem por se aproximar pela direita de quem já estava contornando a praça circular. Observe o esquema acima (A já circula no anel; B deseja ingressar).",
+    "itens_julgamento": [],
+    "comando_final": "Qual orientação técnica correta deve ser repassada pelo agente de trânsito com base no CTB?",
+    "alternativas": {
+      "a": "No caso de rotatória, a preferência é de quem já estiver circulando por ela (veículo A).",
+      "b": "A preferência é sempre do veículo B, pois a regra da direita sobrepõe-se à rotatória.",
+      "c": "Em rotatórias, veículos de passeio sempre têm preferência sobre ônibus e caminhões.",
+      "d": "O veículo A deve parar dentro da rotatória para ceder passagem a todos que chegam pelas vias laterais."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). O art. 29, inciso III, alínea \"b\", do CTB determina expressamente que, no caso de rotatória, tem preferência de passagem o veículo que já estiver circulando por ela (veículo A), evitando travamentos internos. A regra da direita aplica-se apenas \"nos demais casos\" (alínea \"c\").",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-03",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Classificação das vias e velocidades máximas",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante palestra educativa em escola técnica, um agente explica aos futuros motoristas as velocidades máximas regulamentares em vias urbanas ONDE NÃO EXISTIR sinalização regulamentadora (art. 61 do CTB). Julgue as afirmativas como verdadeiras (V) ou falsas (F):",
+    "itens_julgamento": [
+      "( ) Via de trânsito rápido: 80 km/h.",
+      "( ) Via arterial: 60 km/h.",
+      "( ) Via coletora: 50 km/h.",
+      "( ) Via local: 30 km/h."
+    ],
+    "comando_final": "A sequência correta, de cima para baixo, é:",
+    "alternativas": {
+      "a": "V - V - V - V.",
+      "b": "V - F - V - V.",
+      "c": "V - V - F - V.",
+      "d": "F - V - F - V."
+    },
+    "gabarito": "c",
+    "comentario": "A sequência correta é V - V - F - V (alternativa c). A pegadinha está na via coletora: pelo art. 61, § 1º, I, do CTB, as velocidades máximas urbanas sem sinalização são: trânsito rápido = 80 km/h; arterial = 60 km/h; COLETORA = 40 km/h (e não 50 km/h); local = 30 km/h.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-04",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Proteção a ciclistas e pedestres",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em avenida movimentada durante o horário de saída das fábricas, um automóvel ultrapassa um ciclista tirando um \"fino\" a cerca de 40 cm de distância lateral e em alta velocidade, assustando o trabalhador em sua bicicleta.",
+    "itens_julgamento": [],
+    "comando_final": "Segundo o art. 201 do Código de Trânsito Brasileiro, qual é a distância lateral mínima que o condutor deve guardar ao passar ou ultrapassar uma bicicleta?",
+    "alternativas": {
+      "a": "0,50 metro (meio metro).",
+      "b": "1,00 metro.",
+      "c": "1,50 metro.",
+      "d": "3,00 metros."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): 1,50 m. O art. 201 do CTB tipifica como infração média deixar de guardar a distância lateral de um metro e cinquenta centímetros (1,50 m) ao passar ou ultrapassar bicicleta. Além disso, o art. 29, § 2º, lembra que os veículos de maior porte são responsáveis pela segurança dos menores e os motorizados, pela dos não motorizados.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-05",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Prevalência da sinalização e sinais sonoros (apito)",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante uma pane elétrica no centro da cidade, o agente de trânsito assume o controle manual do cruzamento utilizando gestos regulamentares e sinais sonoros de apito. Sobre a hierarquia da sinalização e o código de apito previsto no Anexo II do CTB, julgue os itens:",
+    "itens_julgamento": [
+      "( ) As ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais, inclusive sobre o semáforo.",
+      "( ) Um silvo breve de apito significa \"PARE\".",
+      "( ) Dois silvos breves de apito significam \"PARE\".",
+      "( ) Um silvo longo de apito significa \"DIMINUA A MARCHA\"."
+    ],
+    "comando_final": "A sequência correta é:",
+    "alternativas": {
+      "a": "V - V - F - V.",
+      "b": "V - F - V - V.",
+      "c": "F - F - V - V.",
+      "d": "V - F - V - F."
+    },
+    "gabarito": "b",
+    "comentario": "A sequência correta é V - F - V - V (alternativa b). As ordens do agente têm prevalência máxima (art. 89, I, CTB). Quanto aos sinais sonoros (código clássico de prova!): 1 silvo breve = SIGA (por isso o 2º item é FALSO!); 2 silvos breves = PARE; 1 silvo longo = DIMINUA A MARCHA.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-06",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Sinalização vertical de regulamentação (R-1 e R-2)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/placas/r1_parada_obrigatoria.svg",
+      "alt": "Placa de regulamentação octogonal vermelha com a inscrição PARE",
+      "legenda": "Placa R-1 — Parada Obrigatória (sinalização vertical de regulamentação)."
+    },
+    "enunciado": "Ao realizar fiscalização em interseção urbana com visibilidade reduzida, o agente observa um condutor que apenas reduz levemente a marcha, sem imobilizar o veículo antes de ingressar na via preferencial onde está instalada a placa R-1 apresentada acima.",
+    "itens_julgamento": [],
+    "comando_final": "Sobre a sinalização de regulamentação e a conduta do motorista, assinale a alternativa correta:",
+    "alternativas": {
+      "a": "A placa R-1 tem caráter meramente educativo, não caracterizando infração caso o motorista apenas diminua a velocidade.",
+      "b": "A placa R-1 tem formato octogonal único, caráter imperativo e exige a imobilização total do veículo; avançar sem parar configura infração gravíssima (art. 208 do CTB).",
+      "c": "A placa R-1 possui a mesma exigência da placa triangular R-2 (Dê a Preferência), dispensando parada quando não houver carros próximos.",
+      "d": "Apenas motocicletas e bicicletas estão dispensadas de respeitar a placa R-1."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). A placa R-1 (Parada Obrigatória) tem formato octogonal exclusivo exatamente para ser reconhecida até de costas e impõe a parada TOTAL antes da linha de retenção/interseção; desrespeitá-la equivale a avançar o sinal de parada obrigatória (art. 208 do CTB — infração gravíssima). A R-2 (triângulo invertido) exige ceder preferência, parando apenas se necessário para dar passagem.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-07",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Sinalização R-6a vs R-6c (Parada vs Estacionamento)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/placas/r6c_proibido_parar_estacionar.svg",
+      "alt": "Placa circular vermelha com letra E preta e duas tarjas diagonais cruzadas em X",
+      "legenda": "Placa R-6c — Proibido Parar e Estacionar (duas tarjas cruzadas em X)."
+    },
+    "enunciado": "Diante de um hospital municipal, um motorista mantém o carro ligado com o pisca-alerta acionado sobre a pista, sob a placa R-6c exibida acima, alegando que \"só parou por dois minutos para a esposa descer\".",
+    "itens_julgamento": [],
+    "comando_final": "À luz do CTB e da sinalização vertical, assinale a análise correta:",
+    "alternativas": {
+      "a": "A alegação procede: ligar o pisca-alerta autoriza parada rápida mesmo sob a placa R-6c.",
+      "b": "A placa R-6c (com duas tarjas cruzadas) proíbe APENAS estacionar, liberando embarque e desembarque.",
+      "c": "A placa R-6c proíbe tanto PARAR (embarque/desembarque) quanto ESTACIONAR; já a placa R-6a (apenas uma tarja diagonal) proíbe estacionar, mas permite a parada rápida para embarque e desembarque.",
+      "d": "O agente não pode autuar porque o condutor permaneceu dentro do veículo com o motor ligado."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c). Essa é uma pegadinha clássica: R-6a (uma tarja /) = Proibido Estacionar (permite parada rápida para embarque/desembarque). R-6c (duas tarjas X) = Proibido Parar e Estacionar (não permite sequer parar rapidamente para desembarque, mesmo com motor ligado ou pisca-alerta acionado).",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-08",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Sinalização vertical de advertência (A-32b)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/placas/a32b_passagem_pedestres.svg",
+      "alt": "Placa losangular amarela com borda preta exibindo pedestre sobre faixa de travessia",
+      "legenda": "Placa A-32b — Passagem Sinalizada de Pedestres."
+    },
+    "enunciado": "Durante vistoria de rotina na área escolar, a equipe identifica a placa A-32b ilustrada acima instalada alguns metros antes de uma travessia de pedestres.",
+    "itens_julgamento": [],
+    "comando_final": "Qual é a classificação e a função dessa placa segundo o Manual Brasileiro de Sinalização de Trânsito?",
+    "alternativas": {
+      "a": "Placa de regulamentação, impondo proibição absoluta de circulação de veículos.",
+      "b": "Placa de advertência, destinada a alertar o condutor sobre a existência adiante de passagem sinalizada de pedestres, recomendando atenção e redução de velocidade.",
+      "c": "Placa de indicação turística, apontando o caminho para parques e praças históricas.",
+      "d": "Placa de serviço auxiliar, informando área de estacionamento exclusivo para ambulâncias."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Placas de fundo amarelo em formato losangular pertencem à sinalização de ADVERTÊNCIA: não impõem obrigação/proibição por si sós (isso é função das placas vermelhas/brancas de regulamentação), mas alertam os condutores sobre condições potencialmente perigosas ou de atenção especial à frente — neste caso, passagem sinalizada de pedestres (A-32b).",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-09",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Registro, transferência e licenciamento de veículos",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em operação de fiscalização documental, um cidadão tira dúvidas com o agente sobre o Certificado de Registro de Veículo (CRV) e o licenciamento anual (CRLV-e). Com base nos arts. 123 e 133 do CTB, analise as afirmativas:",
+    "itens_julgamento": [
+      "I. Será obrigatória a expedição de novo Certificado de Registro de Veículo (CRV) quando for alterada qualquer característica do veículo, como a cor predominante.",
+      "II. No caso de transferência de propriedade, o prazo para o adquirente adotar as providências de expedição de novo CRV é de 60 (sessenta) dias.",
+      "III. O porte do CRLV-e (Certificado de Licenciamento Anual) será dispensado quando, no momento da fiscalização, for possível ter acesso ao devido sistema informatizado para verificar se o veículo está licenciado."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I apenas.",
+      "b": "I e III, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): I e III. A pegadinha clássica está em II (igual à Q26 de Icó/2025!): o prazo legal para transferência de propriedade previsto no art. 123, § 1º, do CTB é de 30 (trinta) dias — e NÃO 60 dias. Já I (mudança de característica exige novo CRV) e III (art. 133, parágrafo único — dispensa do porte físico quando há acesso ao sistema informatizado) estão perfeitas.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-10",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Competência do órgão municipal de trânsito",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um município com trânsito municipalizado planeja intensificar a fiscalização urbana e a organização de vagas especiais e travessias de pedestres.",
+    "itens_julgamento": [],
+    "comando_final": "Conforme o art. 24 do Código de Trânsito Brasileiro, assinale a atribuição que compete ao órgão ou entidade executiva de trânsito DO MUNICÍPIO (no âmbito de sua circunscrição):",
+    "alternativas": {
+      "a": "Emitir a Carteira Nacional de Habilitação (CNH) e cassar permissões para dirigir.",
+      "b": "Fiscalizar o trânsito em rodovias federais (BRs) em todo o território nacional.",
+      "c": "Planejar, projetar, regulamentar e operar o trânsito de veículos, pedestres e animais, além de fiscalizar e autuar infrações de circulação, estacionamento e parada.",
+      "d": "Legislar livremente criando novos crimes de trânsito e penas de prisão por lei municipal."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c). O art. 24 do CTB atribui aos municípios planejar, operar, sinalizar e fiscalizar infrações de circulação, estacionamento e parada (além de competências ampliadas pela Lei nº 14.599/2023). (a) é competência do DETRAN (estadual); (b) é competência da PRF (federal); (d) é vedado pela Constituição, pois legislar sobre trânsito e direito penal compete privativamente à União.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-11",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Categorias de habilitação (CNH)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um motorista possui CNH na categoria \"B\" e deseja passar a dirigir um veículo de transporte escolar de passageiros com lotação superior a 8 lugares (excluído o do motorista).",
+    "itens_julgamento": [],
+    "comando_final": "Para conduzir esse veículo legalmente, qual categoria mínima de habilitação ele precisa obter (art. 143 do CTB)?",
+    "alternativas": {
+      "a": "Categoria A.",
+      "b": "Categoria C.",
+      "c": "Categoria D.",
+      "d": "Categoria AB."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Categoria D, exigida para condutores de veículos utilizados no transporte de passageiros cuja lotação exceda 8 lugares, excluído o do motorista. Categoria A = duas ou três rodas; Categoria B = até 3.500 kg e até 8 passageiros (sem contar o motorista); Categoria C = veículos de carga acima de 3.500 kg.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-12",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Penalidades vs Medidas Administrativas",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante uma blitz educativa e fiscalizadora, o agente aborda um veículo com lâmpada do farol queimada à noite. Para diferenciar corretamente a atuação do agente na via e a atuação da autoridade de trânsito no processo administrativo, o CTB separa \"penalidades\" (art. 256) de \"medidas administrativas\" (art. 269).",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que apresenta APENAS medidas administrativas (executáveis pelo agente durante a abordagem):",
+    "alternativas": {
+      "a": "Advertência por escrito e multa.",
+      "b": "Retenção do veículo e remoção do veículo.",
+      "c": "Suspensão do direito de dirigir e cassação da CNH.",
+      "d": "Frequência obrigatória em curso de reciclagem e multa."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): Retenção e Remoção do veículo são MEDIDAS ADMINISTRATIVAS (art. 269 — começam quase todas com R ou T: Retenção, Remoção, Recolhimento, Transbordo, Teste de alcoolemia). As demais opções listam PENALIDADES (art. 256), que dependem de ato da autoridade de trânsito após o devido processo legal.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-13",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Suspensão por pontuação (Lei 14.071/2020)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um condutor (não detentor de EAR — Exerce Atividade Remunerada) procura orientações sobre o limite de pontos na CNH em um período de 12 meses para instauração da penalidade de suspensão do direito de dirigir, conforme a redação atual do art. 261 do CTB (Lei nº 14.071/2020).",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a regra escalonada correta:",
+    "alternativas": {
+      "a": "20 pontos fixos para qualquer tipo de infração, independentemente da gravidade.",
+      "b": "20 pontos caso constem 2 ou mais infrações gravíssimas; 30 pontos caso conste 1 infração gravíssima; e 40 pontos caso não conste nenhuma infração gravíssima no período.",
+      "c": "40 pontos fixos para motoristas particulares e 20 pontos para motoristas profissionais (EAR).",
+      "d": "50 pontos para todos os condutores com mais de cinco anos de habilitação."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Após a Lei nº 14.071/2020, o limite de suspensão por pontos em 12 meses é escalonado conforme as infrações gravíssimas: 20 pts (2 ou mais gravíssimas), 30 pts (1 gravíssima) e 40 pts (nenhuma gravíssima). Para condutor com EAR, o limite é de 40 pontos independentemente da natureza das infrações.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-14",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Alcoolemia e recusa ao etilômetro",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Na fiscalização noturna em evento festivo, um motorista abordado recusa-se expressamente a realizar o teste do etilômetro (bafômetro), alegando que \"quem não sopra não pode ser autuado administrativamente\".",
+    "itens_julgamento": [],
+    "comando_final": "Com base no art. 165-A do CTB, qual é o enquadramento correto da recusa ao teste?",
+    "alternativas": {
+      "a": "A recusa não gera qualquer penalidade administrativa, apenas advertência verbal.",
+      "b": "Configura infração leve, com multa simples e liberação imediata do veículo pelo mesmo motorista.",
+      "c": "Configura infração gravíssima, punida com multa multiplicada por 10 (dez) vezes e suspensão do direito de dirigir por 12 meses, além de recolhimento do documento de habilitação e retenção do veículo.",
+      "d": "Configura exclusivamente crime inafiançável de competência da Polícia Federal, sem multa administrativa."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c). O art. 165-A do CTB pune a recusa a se submeter a teste, exame clínico ou perícia de alcoolemia como infração GRAVÍSSIMA, com multa (10x), suspensão do direito de dirigir por 12 meses e medidas administrativas de recolhimento da habilitação e retenção do veículo (até apresentação de condutor habilitado sóbrio).",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-15",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Resolução CONTRAN nº 248/2007 vs nº 926/2022 (Pegadinha do Edital)",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Atenção redobrada! O Anexo III do edital de Orós cita expressamente a Resolução CONTRAN nº 248/2007 (exatamente como ocorreu em Icó/2025). Considerando a legislação de trânsito vigente, julgue as afirmações como verdadeiras (V) ou falsas (F):",
+    "itens_julgamento": [
+      "( ) A Resolução CONTRAN nº 248/2007 permanece plenamente vigente em todo o território nacional, sem jamais ter sido revogada.",
+      "( ) A Resolução CONTRAN nº 926/2022 revogou expressamente a Resolução nº 248/2007 no processo de consolidação normativa do CONTRAN.",
+      "( ) O tema tratado por essas resoluções diz respeito à lavratura de Auto de Infração, notificações e penalidades aplicáveis a infrações de pessoas físicas ou jurídicas cometidas SEM a utilização de veículos.",
+      "( ) Pessoas jurídicas ou organizadores que obstruam vias públicas sem autorização nunca podem ser autuados pela autoridade de trânsito."
+    ],
+    "comando_final": "A sequência correta, de cima para baixo, é:",
+    "alternativas": {
+      "a": "V - F - V - F.",
+      "b": "F - V - V - F.",
+      "c": "F - F - V - V.",
+      "d": "V - V - F - F."
+    },
+    "gabarito": "b",
+    "comentario": "A sequência correta é F - V - V - F (alternativa b). ESSA É A MAIOR PEGADINHA DO EDITAL! Embora o Anexo III liste a Resolução CONTRAN nº 248/2007, ela foi EXPRESSAMENTE REVOGADA pela Resolução CONTRAN nº 926, de 28/03/2022, que manteve e atualizou os procedimentos administrativos para autuar infrações de pessoas físicas ou jurídicas SEM utilização de veículo (ex.: obstrução de via prevista nos arts. 93, 94 e 245 do CTB).",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-16",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Resolução CONTRAN nº 926/2022 — Infrações sem veículo",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Uma empresa de eventos monta um palco bloqueando completamente uma rua urbana sem prévia permissão da autoridade de trânsito com circunscrição sobre a via (art. 95 do CTB), gerando risco aos moradores e impedindo a passagem de ambulâncias.",
+    "itens_julgamento": [],
+    "comando_final": "Considerando a Resolução CONTRAN nº 926/2022 (que substituiu a revogada Res. 248/2007), assinale a afirmação correta:",
+    "alternativas": {
+      "a": "A empresa não pode ser autuada porque não havia veículo estacionado no local.",
+      "b": "A autoridade de trânsito deve aplicar a multa sem expedir notificação e sem assegurar direito de defesa.",
+      "c": "É cabível a lavratura de Auto de Infração específico para pessoa jurídica sem utilização de veículo, assegurando-se expedição de notificação de autuação, prazo para defesa prévia e penalidade conforme o CTB.",
+      "d": "O agente municipal deve apenas pedir autorização à Polícia Federal antes de lavrar qualquer auto."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c). A Resolução CONTRAN nº 926/2022 padroniza exatamente os procedimentos administrativos (AIT específico, notificações, defesa prévia e recursos) para infrações de responsabilidade de pessoas físicas ou jurídicas SEM uso de veículo, incluindo obstruções e eventos em via pública sem permissão (arts. 93, 94, 95 e 245 do CTB).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-17",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB / CONTRAN — AIT e notificação de autuação",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Após constatar uma infração de trânsito e lavrar o Auto de Infração (AIT), o órgão autuador deve verificar a consistência do documento e expedir a notificação da autuação ao proprietário do veículo.",
+    "itens_julgamento": [],
+    "comando_final": "De acordo com o art. 281, § 1º, II, do CTB, qual é o prazo máximo para expedição da notificação de autuação, sob pena de arquivamento do auto?",
+    "alternativas": {
+      "a": "15 dias contados da data da infração.",
+      "b": "30 dias contados da data da infração.",
+      "c": "60 dias contados da data da infração.",
+      "d": "180 dias contados da data da infração."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): 30 dias. O CTB determina o arquivamento e insubsistência do auto de infração se, no prazo máximo de trinta dias, não for expedida a notificação da autuação. Atenção à diferença em prova: o prazo é para EXPEDIÇÃO (envio) pelo órgão, não necessariamente para o recebimento pelos Correios.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-18",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CONTRAN — Fiscalização eletrônica (radares)",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O município decide instalar medidores de velocidade (radares fixos) em trechos críticos de acidentes. Sobre os requisitos legais para validade da fiscalização eletrônica de velocidade, analise as afirmativas:",
+    "itens_julgamento": [
+      "I. O equipamento medidor de velocidade deve ter seu modelo aprovado e ser verificado periodicamente pelo INMETRO (ou entidade por ele delegada).",
+      "II. Os radares fixos devem ser instalados de forma oculta atrás de árvores ou muros para surpreender o máximo de motoristas possível.",
+      "III. A via deve possuir sinalização vertical de velocidade máxima permitida (placa R-19) em observância às distâncias regulamentares definidas pelo CONTRAN."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I apenas.",
+      "b": "I e III, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): I e III. Os requisitos de validade exigem aferição/verificação metrológica pelo INMETRO (a cada 12 meses) e devida sinalização regulamentar R-19. A afirmativa II contraria as normas vigentes do CONTRAN (Res. 798/2020), que vedam obstrução/ocultação da visibilidade do medidor e determinam transparência na localização dos equipamentos fixos.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-19",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Lei de Improbidade Administrativa (dolo específico)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um servidor público municipal cometeu um erro administrativo não intencional ao preencher um relatório de vistoria, sem qualquer má-fé, sem desvio de verbas e sem intenção de obter vantagem ou prejudicar o erário. Um adversário político pede sua condenação por ato de improbidade administrativa.",
+    "itens_julgamento": [],
+    "comando_final": "À luz da Lei de Improbidade Administrativa (Lei nº 8.429/1992, com a reforma da Lei nº 14.230/2021), assinale a alternativa correta:",
+    "alternativas": {
+      "a": "Configura improbidade administrativa culposa automaticamente, bastando a ocorrência do erro.",
+      "b": "Não se configura ato de improbidade administrativa, pois a legislação vigente exige comprovação de DOLO ESPECÍFICO (vontade livre e consciente de alcançar o resultado ilícito).",
+      "c": "A reforma de 2021 manteve a improbidade culposa para todos os casos de violação de princípios.",
+      "d": "O servidor responde criminalmente apenas se for vereador ou prefeito."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Após a Lei nº 14.230/2021 (tema adorado pela UPA — veja Q23 de Icó/2025!), foi extinta a modalidade culposa da improbidade administrativa: exige-se DOLO ESPECÍFICO (vontade livre e consciente de alcançar o resultado ilícito tipificado na lei). O mero exercício da função ou erro sem dolo não configura improbidade.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-20",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Lei de Improbidade Administrativa — Modalidades",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um agente de trânsito aceita receber quantia em dinheiro de um condutor em troca de cancelar dolosamente a lavratura de um auto de infração gravíssima por embriaguez.",
+    "itens_julgamento": [],
+    "comando_final": "Na Lei de Improbidade Administrativa (Lei nº 8.429/1992), qual modalidade de ato de improbidade melhor enquadra o recebimento de vantagem econômica indevida em razão do cargo?",
+    "alternativas": {
+      "a": "Ato de improbidade que importa enriquecimento ilícito (art. 9º).",
+      "b": "Simples infração de trânsito de natureza leve.",
+      "c": "Conduta lícita amparada pelo princípio da eficiência.",
+      "d": "Falta disciplinar irrelevante insuscetível de punição."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). Receber dinheiro ou qualquer vantagem econômica indevida para fazer ou deixar de fazer ato de ofício caracteriza ato de improbidade que importa ENRIQUECIMENTO ILÍCITO (art. 9º da Lei nº 8.429/92), além de configurar crime contra a Administração Pública (corrupção passiva) e grave falta funcional.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-21",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Estatuto dos Servidores Públicos — Instâncias e PAD",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Considerando as normas gerais estatutárias e constitucionais aplicáveis aos servidores públicos municipais, analise as afirmativas abaixo:",
+    "itens_julgamento": [
+      "I. As sanções civis, penais e administrativas poderão cumular-se, sendo independentes entre si.",
+      "II. No Processo Administrativo Disciplinar (PAD), deve-se assegurar ao servidor acusado o direito ao contraditório e à ampla defesa.",
+      "III. A absolvição penal por falta de provas impede automaticamente qualquer punição administrativa pelo mesmo fato."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e II, apenas.",
+      "b": "I e III, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): I e II. As esferas administrativa, civil e penal são independentes e cumuláveis (I), e o art. 5º, LV, da CF garante contraditório e ampla defesa no PAD (II). A III está errada: apenas a absolvição penal que negue a EXISTÊNCIA DO FATO ou a AUTORIA vincula a esfera administrativa — a absolvição por falta de provas NÃO impede punição administrativa.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-22",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Estatuto dos Servidores Públicos — Deveres e proibições",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em um domingo de folga, um agente de trânsito retira uma viatura oficial do pátio municipal para levar familiares a um passeio em cidade vizinha, alegando que abasteceu o veículo com o próprio dinheiro.",
+    "itens_julgamento": [],
+    "comando_final": "Sob a ótica dos deveres e proibições estatutárias e da ética pública, a conduta é:",
+    "alternativas": {
+      "a": "Permitida, desde que o servidor pague o combustível utilizado.",
+      "b": "Inadequada e proibida, pois constitui utilização de bem/patrimônio público para fins particulares, sujeita a apuração e penalidade disciplinar.",
+      "c": "Autorizada automaticamente quando o veículo não estiver sendo usado em blitz no mesmo horário.",
+      "d": "Incentivada como forma de valorização do funcionalismo municipal."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). Utilizar pessoal ou recursos materiais da repartição (como viatura oficial) em serviços ou atividades particulares é proibição clássica dos estatutos dos servidores públicos, violando a moralidade e o interesse público — mesmo que o servidor arque com o combustível.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-23",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Ética e Cidadania — Princípios da Administração Pública",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Ao flagrar um veículo estacionado sobre a calçada bloqueando a rampa de acessibilidade, o agente percebe que o motorista é seu primo e também conhecido comerciante local. Mesmo pressionado para \"deixar passar dessa vez\", o agente mantém postura respeitosa e lavra o auto de infração normalmente.",
+    "itens_julgamento": [],
+    "comando_final": "Qual princípio constitucional da Administração Pública (art. 37 da CF) foi diretamente cumprido pela postura do agente?",
+    "alternativas": {
+      "a": "Impessoalidade.",
+      "b": "Pessoalidade.",
+      "c": "Sigilo absoluto.",
+      "d": "Facultatividade normativa."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): Impessoalidade (um dos pilares do mnemônico LIMPE: Legalidade, Impessoalidade, Moralidade, Publicidade e Eficiência). A atuação pública deve atender ao interesse coletivo sem favorecimentos, perseguições ou tratamento diferenciado em razão de parentesco ou influência política.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-24",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Relação Interpessoal — Comunicação assertiva",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O trabalho diário do agente de trânsito envolve interações tensas com motoristas exaltados e cidadãos apressados. Sobre comunicação interpessoal e atendimento ao público, marque (V) para verdadeiro ou (F) para falso:",
+    "itens_julgamento": [
+      "( ) A comunicação assertiva permite expressar limites, normas e decisões com firmeza e respeito, sem recorrer a agressividade ou submissão.",
+      "( ) Responder aos gritos de um motorista com insultos mais altos é técnica recomendada para restaurar rapidamente a autoridade.",
+      "( ) A escuta ativa envolve ouvir com atenção, sem interromper precipitadamente, para compreender a dúvida ou reclamação do cidadão.",
+      "( ) O \"rapport\" refere-se à construção de uma relação de empatia, confiança e sintonia profissional durante o atendimento."
+    ],
+    "comando_final": "A sequência correta é:",
+    "alternativas": {
+      "a": "V - F - V - V.",
+      "b": "V - V - F - V.",
+      "c": "F - F - V - V.",
+      "d": "V - F - V - F."
+    },
+    "gabarito": "a",
+    "comentario": "A sequência correta é V - F - V - V (alternativa a). Comunicação assertiva, escuta ativa e rapport favorecem o atendimento ético e reduzem escaladas de violência no trânsito. A única falsa é a 2ª: reagir com gritos/insultos caracteriza comunicação agressiva e agrava o conflito.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-25",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Relação Interpessoal — Gestão de conflitos",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Dois agentes de uma mesma equipe divergem sobre a melhor escala de posicionamento em uma operação escolar. Em vez de impor a decisão unilateralmente ou ignorar o problema, o coordenador reúne ambos para ouvir os argumentos e construir juntos uma solução que atenda às metas de segurança e às necessidades da equipe.",
+    "itens_julgamento": [],
+    "comando_final": "Segundo os modelos clássicos de gestão de conflitos (Thomas-Kilmann), essa estratégia é denominada:",
+    "alternativas": {
+      "a": "Evitação (fuga do conflito).",
+      "b": "Competição (ganha-perde).",
+      "c": "Acomodação (ceder totalmente para evitar atrito).",
+      "d": "Colaboração (ganha-ganha)."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d): Colaboração (abordagem ganha-ganha), na qual as partes dialogam com alta assertividade e alta cooperação para construir uma solução integradora. Evitação ignora o conflito; Competição impõe a vontade de um lado; Acomodação consiste em ceder sem defender as próprias necessidades.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-26",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Relação Interpessoal — Feedback construtivo",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um supervisor precisa orientar um agente recém-empossado que preencheu incorretamente o campo de observação em dois relatórios seguidos. Para promover melhoria sem humilhar o servidor, o supervisor opta por dar um feedback construtivo.",
+    "itens_julgamento": [],
+    "comando_final": "Qual prática caracteriza um feedback profissional adequado (incluindo a técnica do feedback sanduíche)?",
+    "alternativas": {
+      "a": "Chamar a atenção do servidor em público diante de todos os colegas usando rótulos pessoais como \"você é desleixado\".",
+      "b": "Conversar em reservado, reconhecer pontos positivos do trabalho, apontar objetivamente o erro no preenchimento (foco no comportamento/fato) e encerrar com orientação prática e apoio para a melhoria.",
+      "c": "Guardar silêncio durante todo o ano e mencionar o erro apenas na avaliação final de estágio probatório.",
+      "d": "Enviar um áudio ironizando o erro no grupo geral de mensagens da repartição."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). O feedback construtivo (especialmente no modelo sanduíche: ponto positivo + ponto de melhoria específico + reforço/plano de ação) ocorre em ambiente privado, foca em comportamentos e fatos observáveis (nunca em ataques pessoais) e é tempestivo.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-27",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Informática Básica — Armazenamento em nuvem e backup",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um setor administrativo utiliza uma pasta sincronizada com serviço de nuvem (como Google Drive ou OneDrive) para manter relatórios de operações diárias. Um servidor exclui acidentalmente um arquivo dessa pasta no computador do trabalho.",
+    "itens_julgamento": [],
+    "comando_final": "Com base no funcionamento padrão da sincronização bidirecional em nuvem, assinale a alternativa correta:",
+    "alternativas": {
+      "a": "Por padrão, a exclusão na pasta sincronizada reflete-se também na nuvem (geralmente indo para a lixeira da nuvem por período limitado antes da remoção definitiva).",
+      "b": "O armazenamento em nuvem funciona apenas sem internet e nunca realiza backup.",
+      "c": "Apagar um arquivo em uma pasta sincronizada cria automaticamente uma cópia protegida em todos os e-mails da prefeitura.",
+      "d": "Serviços de nuvem só armazenam fotografias, sendo impossível salvar documentos de texto ou planilhas."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). Pegadinha clássica de informática (estilo Q30 de Icó/2025!): sincronização NÃO é o mesmo que backup imutável offline — ao apagar um arquivo dentro de uma pasta sincronizada, a exclusão tende a ser espelhada na nuvem (indo temporariamente para a lixeira do serviço, onde costuma poder ser restaurada por um prazo como 30 dias).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-28",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Informática Básica — Segurança da informação (phishing e 2FA)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um agente recebe no computador institucional um e-mail com logomarca quase idêntica à do sistema estadual, informando: \"URGENTE: sua conta será bloqueada em 2 horas; clique no link abaixo e informe seu CPF e senha\".",
+    "itens_julgamento": [],
+    "comando_final": "Esse golpe baseado em engenharia social para roubar credenciais é conhecido como:",
+    "alternativas": {
+      "a": "Firewall.",
+      "b": "Phishing.",
+      "c": "Desfragmentação.",
+      "d": "Criptografia simétrica."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): Phishing — fraude que utiliza mensagens falsas com senso de urgência (e-mail, SMS/smishing ou sites clonados) para enganar o usuário e capturar senhas, CPF ou dados bancários. Firewall é barreira de proteção de rede; desfragmentação organiza arquivos em disco rígido; criptografia protege dados por codificação.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-OROS-ES-29",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Informática Básica — Planilhas eletrônicas (PROCV e referências)",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Para controlar estatísticas mensais de autos de infração no Microsoft Excel ou LibreOffice Calc, um servidor utiliza funções e referências de célula. Julgue as proposições:",
+    "itens_julgamento": [
+      "I. Na função =PROCV(valor_procurado; matriz_tabela; núm_índice_coluna; FALSO), a busca pelo \"valor_procurado\" é realizada obrigatoriamente na primeira coluna à esquerda da matriz_tabela.",
+      "II. O argumento FALSO (ou 0) ao final do PROCV solicita uma correspondência exata do valor procurado.",
+      "III. A referência $A$1 indica uma referência relativa, que muda automaticamente de coluna e linha quando a fórmula é arrastada."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e II, apenas.",
+      "b": "I e III, apenas.",
+      "c": "II e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): I e II. A função PROCV procura sempre na PRIMEIRA coluna à esquerda da tabela (I) e o argumento FALSO/0 força correspondência exata (II). A afirmativa III está incorreta porque o cifrão ($A$1) cria uma referência ABSOLUTA (fixa linha e coluna ao copiar/arrastar a fórmula).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-OROS-ES-30",
+    "origem": "Inédita — Estilo UPA (Orós/CE 2026)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Informática Básica — Correio eletrônico e navegadores",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Ao enviar um comunicado oficial por e-mail para diversos órgãos externos que não devem ver os endereços eletrônicos uns dos outros, e ao pesquisar normas em um navegador no modo \"anônimo\", o servidor deve conhecer o funcionamento dessas ferramentas.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa correta:",
+    "alternativas": {
+      "a": "Os destinatários devem ser inseridos no campo CCO (Cópia Oculta), ocultando seus endereços entre si; já a navegação anônima apenas evita salvar histórico/cookies no dispositivo local, não ocultando o tráfego do provedor de internet ou da rede da instituição.",
+      "b": "Para ocultar endereços de e-mail, deve-se usar o campo CC (Com Cópia).",
+      "c": "O modo de navegação anônima torna o computador 100% invisível para hackers, provedores de internet e órgãos governamentais.",
+      "d": "Sites iniciados por \"http://\" sem o \"S\" oferecem exatamente o mesmo nível de criptografia em trânsito que sites \"https://\"."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a). CCO (Cópia Oculta / Bcc) impede que os destinatários visualizem os endereços uns dos outros (CC exibe todos!). E o modo anônimo do navegador NÃO garante anonimato na rede — ele apenas não grava histórico, cookies e dados de formulário localmente no aparelho após fechar a janela.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  }
+]

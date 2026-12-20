@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" role="img" aria-labelledby="title desc">
+  <title id="title">Croqui de rotatória urbana</title>
+  <desc id="desc">Esquema de rotatória urbana mostrando o Veículo A já circulando na rotatória no sentido anti-horário e o Veículo B aproximando-se pela via de acesso sul.</desc>
+  <rect width="460" height="400" fill="#dbe6d6"/>
+  <!-- Vias de acesso -->
+  <rect x="180" y="0" width="100" height="400" fill="#475569"/>
+  <rect x="0" y="150" width="460" height="100" fill="#475569"/>
+  <!-- Anel da rotatória -->
+  <circle cx="230" cy="200" r="118" fill="#475569" stroke="#cbd5e1" stroke-width="5"/>
+  <!-- Ilha central -->
+  <circle cx="230" cy="200" r="54" fill="#65a30d" stroke="#cbd5e1" stroke-width="5"/>
+  <circle cx="230" cy="200" r="34" fill="#84cc16" opacity="0.65"/>
+  <text x="230" y="204" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#ffffff">ROTATÓRIA</text>
+
+  <!-- Setas direcionais do fluxo anti-horário -->
+  <path d="M230,114 A86,86 0 0 0 144,200" fill="none" stroke="#f8fafc" stroke-width="3" stroke-dasharray="10 8"/>
+  <polygon points="144,208 137,194 151,194" fill="#f8fafc"/>
+  <path d="M230,286 A86,86 0 0 0 316,200" fill="none" stroke="#f8fafc" stroke-width="3" stroke-dasharray="10 8"/>
+  <polygon points="316,192 309,206 323,206" fill="#f8fafc"/>
+
+  <!-- Veículo A já circulando na rotatória (lado leste/sul indo no sentido anti-horário) -->
+  <g transform="translate(274, 240) rotate(-42)">
+    <rect x="-26" y="-17" width="52" height="34" rx="8" fill="#0ea5e9" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="0" y="7" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#ffffff" transform="rotate(42 0 0)">A</text>
+  </g>
+  <!-- Veículo B ingressando pela via sul -->
+  <g transform="translate(238, 330)">
+    <rect x="0" y="0" width="34" height="54" rx="8" fill="#ea580c" stroke="#ffffff" stroke-width="2.5"/>
+    <text x="17" y="34" text-anchor="middle" font-family="system-ui, sans-serif" font-size="19" font-weight="800" fill="#ffffff">B</text>
+  </g>
+  <!-- Seta B -->
+  <line x1="255" y1="322" x2="255" y2="296" stroke="#fed7aa" stroke-width="4" stroke-linecap="round"/>
+  <polygon points="255,286 248,300 262,300" fill="#fed7aa"/>
+
+  <!-- Placa esquemática / Legenda -->
+  <rect x="14" y="14" width="154" height="54" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="24" y="34" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0369a1">● A: já circula no anel</text>
+  <text x="24" y="54" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#c2410c">● B: deseja ingressar</text>
+</svg>

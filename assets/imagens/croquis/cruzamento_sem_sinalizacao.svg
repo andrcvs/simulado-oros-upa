@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 460 400" role="img" aria-labelledby="title desc">
+  <title id="title">Croqui de cruzamento urbano sem sinalização</title>
+  <desc id="desc">Cruzamento perpendicular de duas vias urbanas sem semáforo ou placas. O Veículo A trafega de baixo para cima e o Veículo B aproxima-se pela direita de A, de leste para oeste.</desc>
+  <rect width="460" height="400" fill="#dbe6d6"/>
+  <!-- Vias -->
+  <rect x="160" y="0" width="140" height="400" fill="#475569"/>
+  <rect x="0" y="130" width="460" height="140" fill="#475569"/>
+  <!-- Calçadas / meio-fio -->
+  <g fill="#cbd5e1">
+    <rect x="0" y="118" width="160" height="12"/>
+    <rect x="300" y="118" width="160" height="12"/>
+    <rect x="0" y="270" width="160" height="12"/>
+    <rect x="300" y="270" width="160" height="12"/>
+    <rect x="148" y="0" width="12" height="130"/>
+    <rect x="300" y="0" width="12" height="130"/>
+    <rect x="148" y="270" width="12" height="130"/>
+    <rect x="300" y="270" width="12" height="130"/>
+  </g>
+  <!-- Faixas tracejadas amarelas -->
+  <g stroke="#facc15" stroke-width="4" stroke-dasharray="16 14">
+    <line x1="230" y1="8" x2="230" y2="122"/>
+    <line x1="230" y1="278" x2="230" y2="392"/>
+    <line x1="8" y1="200" x2="152" y2="200"/>
+    <line x1="308" y1="200" x2="452" y2="200"/>
+  </g>
+  <!-- Aviso de ausência de sinalização -->
+  <rect x="12" y="14" width="128" height="44" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.5"/>
+  <text x="76" y="33" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f4c5c">SEM SEMÁFORO</text>
+  <text x="76" y="48" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#0f4c5c">E SEM PLACAS</text>
+
+  <!-- Veículo A (pelo Sul, indo para o Norte, na sua mão direita) -->
+  <g transform="translate(244, 294)">
+    <rect x="0" y="0" width="42" height="72" rx="10" fill="#0ea5e9" stroke="#ffffff" stroke-width="2.5"/>
+    <rect x="6" y="14" width="30" height="14" rx="3" fill="#bae6fd"/>
+    <text x="21" y="54" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">A</text>
+  </g>
+  <!-- Seta A -->
+  <line x1="265" y1="286" x2="265" y2="242" stroke="#bae6fd" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="265,228 256,246 274,246" fill="#bae6fd"/>
+
+  <!-- Veículo B (pelo Leste, indo para o Oeste, à direita de A) -->
+  <g transform="translate(328, 146)">
+    <rect x="0" y="0" width="72" height="42" rx="10" fill="#ea580c" stroke="#ffffff" stroke-width="2.5"/>
+    <rect x="14" y="6" width="14" height="30" rx="3" fill="#fed7aa"/>
+    <text x="50" y="28" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="800" fill="#ffffff">B</text>
+  </g>
+  <!-- Seta B -->
+  <line x1="320" y1="167" x2="276" y2="167" stroke="#fed7aa" stroke-width="5" stroke-linecap="round"/>
+  <polygon points="262,167 280,158 280,176" fill="#fed7aa"/>
+
+  <!-- Legenda -->
+  <rect x="12" y="344" width="128" height="44" rx="8" fill="#ffffff" stroke="#94a3b8" stroke-width="1.2"/>
+  <text x="76" y="363" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" fill="#334155">Cruzamento</text>
+  <text x="76" y="378" text-anchor="middle" font-family="system-ui, sans-serif" font-size="11" font-weight="700" fill="#334155">Art. 29, III, CTB</text>
+</svg>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="title desc">
+  <title id="title">Placa R-1 — Parada Obrigatória</title>
+  <desc id="desc">Placa de regulamentação octogonal vermelha com borda branca e palavra PARE em letras brancas.</desc>
+  <rect width="260" height="260" fill="#f8fafc" rx="16"/>
+  <polygon points="84,22 176,22 238,84 238,176 176,238 84,238 22,176 22,84" fill="#c81e1e" stroke="#1f2937" stroke-width="2"/>
+  <polygon points="88,32 172,32 228,88 228,172 172,228 88,228 32,172 32,88" fill="#c81e1e" stroke="#ffffff" stroke-width="6"/>
+  <text x="130" y="148" text-anchor="middle" font-family="Arial Black, system-ui, sans-serif" font-size="52" font-weight="900" fill="#ffffff" letter-spacing="1">PARE</text>
+</svg>

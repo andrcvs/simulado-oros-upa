@@ -1,0 +1,9 @@
+# Arquivos pessoais e documentos-fonte pesados (não publicar no GitHub Pages)
+Arquivos de contexto basico/
+contexto_do_projeto_para_antigravity_ide.md
+
+# Arquivos temporários do sistema e scripts de validação
+.DS_Store
+Thumbs.db
+*.tmp
+validate_tmp.mjs

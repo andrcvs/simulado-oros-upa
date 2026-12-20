@@ -1,0 +1,755 @@
+[
+  {
+    "id": "UPA-ICO-2025-Q01",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Coesão, progressão textual e conectivos",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "A partir da leitura atenta do texto \"O aumento da temporada de pólen\", analise as proposições abaixo sobre coesão, coerência e relações lógico-discursivas:",
+    "itens_julgamento": [
+      "I. No primeiro parágrafo, o vocábulo \"Mas\" estabelece uma relação de adição entre a raridade dos eventos de asma de tempestade e o aumento do risco de exposição ao pólen.",
+      "II. No trecho \"O inverno se aquece, a primavera começa mais cedo e o outono se atrasa\", a vírgula empregada entre as duas primeiras orações indica uma elipse verbal.",
+      "III. A expressão \"Por isso\", presente no oitavo parágrafo, introduz uma conclusão decorrente das mudanças sazonais mencionadas na frase imediatamente anterior.",
+      "IV. O uso do termo \"também\", no décimo primeiro e no décimo segundo parágrafos, contribui para a progressão textual ao acrescentar novos fatores que agravam o cenário alérgico."
+    ],
+    "comando_final": "É correto afirmar que:",
+    "alternativas": {
+      "a": "Apenas I e II estão corretas.",
+      "b": "Apenas II e III estão corretas.",
+      "c": "Apenas I, III e IV estão corretas.",
+      "d": "Apenas III e IV estão corretas."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d): apenas III e IV. A afirmativa I é falsa porque \"Mas\" é conjunção adversativa (oposição/contraste), não aditiva. A afirmativa II é falsa porque a vírgula apenas separa orações coordenadas em enumeração (não há verbo elíptico/omitido). \"Por isso\" (III) tem valor conclusivo/explicativo e \"também\" (IV) soma argumentos garantindo a progressão textual.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q02",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Ortografia oficial",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "A ortografia oficial exige atenção ao emprego de letras como G/J, S/Z e X/CH. Assinale a alternativa em que há uma palavra grafada de forma INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a opção que contém erro ortográfico:",
+    "alternativas": {
+      "a": "O sujeito agiu como um verdadeiro cafageste durante a discussão.",
+      "b": "A majestade daquele monumento histórico impressionou os visitantes.",
+      "c": "O pesquisador manteve a lucidez diante da escassez de dados.",
+      "d": "O projeto sofreu um pequeno atraso devido à burocracia."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa INCORRETA é (a): \"cafageste\" está grafado com G, mas a forma oficial correta é \"cafajeste\" (com J). Em (b) \"majestade\" (com J), (c) \"lucidez\" e \"escassez\" (com Z), e (d) \"atraso\" (com S) estão todos grafados corretamente.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q03",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Significação das palavras, sinonímia e parônimos",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Com base nas noções de semântica (sinonímia, antonímia, paronímia e homonímia), assinale a alternativa INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Identifique a afirmação falsa sobre significação vocabular:",
+    "alternativas": {
+      "a": "Os termos \"alérgico\" e \"sensível\" podem manter relação de proximidade semântica dependendo do contexto médico.",
+      "b": "Palavras sinônimas mantêm sempre o exato mesmo sentido e podem ser substituídas livremente em qualquer frase, independentemente do contexto.",
+      "c": "Parônimos são palavras com grafia e pronúncia parecidas, mas com significados distintos, como \"iminente\" e \"eminente\".",
+      "d": "Homônimos possuem a mesma grafia ou a mesma pronúncia, diferenciando-se pelo sentido empregado na oração."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa INCORRETA (gabarito b) afirma que sinônimos são sempre intercambiáveis independentemente do contexto. Na linguística e na gramática normativa, raramente existem sinônimos perfeitos: a substituição depende sempre do contexto, do registro (formal/informal) e da regência. As demais opções definem corretamente proximidade semântica, parônimos e homônimos.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q04",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Acentuação gráfica e crase",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Sobre a acentuação gráfica e o emprego da crase em vocábulos retirados do texto \"O aumento da temporada de pólen\", julgue os itens a seguir como verdadeiros (V) ou falsos (F):",
+    "itens_julgamento": [
+      "( ) Em \"devido às emissões\", o acento grave é facultativo.",
+      "( ) Os vocábulos \"alérgicas\", \"pólen\" e \"ciências\" recebem acento gráfico em razão de serem todos proparoxítonos.",
+      "( ) A palavra \"pólen\" é acentuada pela mesma regra gramatical que justifica a acentuação de \"hífen\".",
+      "( ) As palavras \"níveis\" e \"carbono\" possuem a mesma acentuação tônica, todavia, não possuem a mesma acentuação gráfica."
+    ],
+    "comando_final": "A sequência correta, de cima para baixo, é:",
+    "alternativas": {
+      "a": "V - F - V - F.",
+      "b": "F - F - V - V.",
+      "c": "F - V - F - V.",
+      "d": "V - V - F - F."
+    },
+    "gabarito": "b",
+    "comentario": "A sequência correta é F - F - V - V (alternativa b). (F) \"devido às emissões\": a crase é OBRIGATÓRIA (\"devido a\" + artigo \"as\"), nunca facultativa. (F) Apenas \"alérgicas\" é proparoxítona; \"pólen\" e \"ciências\" são paroxítonas. (V) \"pólen\" e \"hífen\" são ambas paroxítonas terminadas em N. (V) \"ní-veis\" e \"car-bo-no\" são ambas paroxítonas (mesma sílaba tônica = penúltima), mas só \"níveis\" leva acento gráfico (ditongo aberto/crescente em paroxítona).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q05",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Flexão e plural de substantivos",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Analise a flexão de plural dos substantivos destacados nas frases abaixo:",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que apresenta plural INCORRETO:",
+    "alternativas": {
+      "a": "Os anciãos da aldeia reuniram-se para debater as mudanças no clima.",
+      "b": "Ele guarda suas canetas-tinteiro dentro da gaveta do escritório.",
+      "c": "Os cidadãos cobraram ações imediatas contra a poluição do ar.",
+      "d": "Os refrões das músicas antigas ainda são cantados pela população."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa considerada INCORRETA pela banca UPA (gabarito d) é \"Os refrões\". Na gramática tradicional exigida por concursos mais rígidos, o plural clássico de \"refrão\" é \"refrãos\" ou \"refrães\" (embora dicionários modernos registrem variantes populares). Atenção: \"anciãos\" (a) admite também \"anciães/anciões\", \"canetas-tinteiro\" (b) varia apenas o 1º elemento (ou ambos em alguns registros) e \"cidadãos\" (c) tem plural único \"cidadãos\".",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q06",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Regência verbal e nominal",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Quanto às normas de regência verbal e nominal da língua portuguesa padrão, assinale a alternativa em que HOUVE FALHA gramatical:",
+    "itens_julgamento": [],
+    "comando_final": "Identifique a frase com erro de regência:",
+    "alternativas": {
+      "a": "As plantas alérgicas causam prejuízo às pessoas mais sensíveis.",
+      "b": "Os cientistas assistiram ao fenômeno durante duas décadas.",
+      "c": "Os pesquisadores visam ao controle das emissões de CO2.",
+      "d": "Paguei o médico logo após a consulta sobre alergias."
+    },
+    "gabarito": "d",
+    "comentario": "HOUVE FALHA em (d): o verbo \"pagar\" é transitivo direto quando se refere a COISA (\"paguei a consulta\"), mas transitivo INDIRETO (exige preposição \"a\") quando se refere a PESSOA. O correto é \"Paguei ao médico\". Em (a) \"prejuízo a\", (b) \"assistir a\" (presenciar) e (c) \"visar a\" (objetivar) estão corretos.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q07",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Fonologia (dígrafos e encontros vocálicos/consonantais)",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Considere vocábulos presentes no texto \"O aumento da temporada de pólen\" e analise as afirmações fonológicas:",
+    "itens_julgamento": [
+      "I. No vocábulo \"chuvas\" (ou \"chaves\" no campo fonológico do dígrafo), as letras \"ch\" formam um dígrafo consonantal, representando um único fonema.",
+      "II. Na palavra \"quente\" (ou \"aquela\"), \"qu\" atua como dígrafo porque o \"u\" não é pronunciado.",
+      "III. Na palavra \"pólen\", todas as letras representam exatamente o mesmo número de vogais orais sem nasalidade.",
+      "IV. Em \"tempestade\", ocorre encontro nasal/dígrafo vocálico na sílaba inicial \"tem\"."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e II, apenas.",
+      "b": "II e III, apenas.",
+      "c": "I, III e IV, apenas.",
+      "d": "I, II e IV, apenas."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d): I, II e IV apenas. Em (I) \"ch\" é dígrafo consonantal (/ʃ/); em (II) \"qu\" antes de E/I sem pronúncia do U é dígrafo (/k/); em (IV) \"em\" seguido de consoante forma dígrafo vocálico nasal (/ẽ/). A afirmativa III é falsa porque em \"pólen\" a terminação \"-en\" produz vogal nasal.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q08",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Concordância verbal",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "A concordância verbal é corretamente observada em todas as frases abaixo, EXCETO em:",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que apresenta erro de concordância verbal:",
+    "alternativas": {
+      "a": "Havia muitos casos de febre do feno naquele país.",
+      "b": "Faz vinte anos que os pesquisadores iniciaram o estudo.",
+      "c": "Aumentaram as concentrações de pólen na atmosfera.",
+      "d": "Soou cinco horas no relógio da torre quando a tempestade começou."
+    },
+    "gabarito": "d",
+    "comentario": "O erro de concordância está em (d): os verbos \"dar\", \"bater\" e \"soar\" indicando horas concordam com o numeral (sujeito) quando não há outro sujeito expresso. Assim, o correto é \"Soaram cinco horas\" (e se houvesse \"o relógio\" como sujeito sem preposição: \"O relógio soou cinco horas\"). Em (a) \"Havia\" e (b) \"Faz\" são verbos impessoais (singular); em (c) \"Aumentaram\" concorda com \"as concentrações\".",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q09",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Substituição pronominal",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "No texto, há referências constantes a sujeitos e objetos. Assinale a alternativa em que a substituição do complemento por pronome pessoal oblíquo está INCORRETA:",
+    "itens_julgamento": [],
+    "comando_final": "Marque a opção com desvio na substituição pronominal:",
+    "alternativas": {
+      "a": "As plantas emitem as partículas no ar. (emitem-nas)",
+      "b": "O estudo analisou os dados apresentando os resultados ao público. (apresentando-lhes os resultados / apresentando-lhes)",
+      "c": "A mudança climática agrava o problema. (agrava-o)",
+      "d": "Os pesquisadores devem reduzir as emissões. (reduzi-las)"
+    },
+    "gabarito": "b",
+    "comentario": "Na questão real da UPA (gabarito b), o verbo \"apresentar\" exige objeto direto (\"os resultados\") substituível por \"-os\" (\"apresentando-os\") e NÃO por \"-lhes\" quando retoma o complemento direto (\"os resultados\" / \"os dados\"). Em (a) terminação nasal recebe \"-nas\"; em (c) objeto direto singular recebe \"-o\"; em (d) infinitivo perde R e recebe \"-las\".",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q10",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Língua Portuguesa",
+    "assunto_edital": "Compreensão e interpretação de texto",
+    "formato": "direta",
+    "texto_base_id": "TXT-ICO-2025-01",
+    "imagem": null,
+    "enunciado": "Considerando as informações apresentadas no texto \"O aumento da temporada de pólen\", é possível afirmar todas as opções abaixo, EXCETO:",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que extrapola ou não é sustentada pelo texto:",
+    "alternativas": {
+      "a": "O aquecimento global faz com que as temporadas de pólen comecem mais cedo e se prolonguem por mais dias.",
+      "b": "Concentrações mais elevadas de dióxido de carbono (CO2) estimulam maior produção de pólen em plantas como certas gramas e carvalhos.",
+      "c": "Na América do Norte, um estudo realizado entre 1995 e 2015 apontou aumento da temporada de pólen de ambrósia em 10 de 11 locais analisados.",
+      "d": "As alergias provocadas pela ambrósia atingem hoje, de maneira uniforme e idêntica, 50 milhões de pessoas em todas as populações ao redor do mundo."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa INCORRETA (gabarito d) faz extrapolação abusiva: o texto afirma expressamente que as alergias causadas pelo pólen da ambrósia afetam cerca de 50 milhões de pessoas \"somente nos Estados Unidos\" (5º parágrafo), e que as mudanças são mais drásticas em regiões específicas — nunca de forma uniforme em todas as populações ao redor do mundo.",
+    "dificuldade": "facil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q11",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Aspectos históricos e culturais do Ceará",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": {
+      "src": "./assets/imagens/locais/teatro_ico.svg",
+      "alt": "Fachada histórica estilizada do Teatro da Ribeira dos Icós",
+      "legenda": "Teatro da Ribeira dos Icós — Acervo arquitetônico (Icó - CE)."
+    },
+    "enunciado": "A seguir, apresentamos uma representação da fachada de um dos mais importantes exemplos do acervo arquitetônico histórico do Ceará: o Teatro da Ribeira dos Icós, inaugurado em 1860 e marcado por simetria, colunas, arcos plenos e equilíbrio geométrico.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a assertiva que corretamente identifica o estilo arquitetônico predominante:",
+    "alternativas": {
+      "a": "Barroco.",
+      "b": "Românico.",
+      "c": "Neoclássico.",
+      "d": "Art nouveau."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Neoclássico. O Teatro da Ribeira dos Icós (1860) é um marco do estilo Neoclássico no Ceará, caracterizado pela retomada de elementos greco-romanos (colunas/pilastras simétricas, frontão triangular e proporções geométricas regulares). O Barroco privilegia curvas e rebuscamento; o Românico remete à Idade Média europeia; o Art nouveau usa formas orgânicas e sinuosas do fim do séc. XIX.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q12",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades globais — Geopolítica e Saúde Pública",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Analise as proposições abaixo sobre temas de destaque no cenário internacional em 2025:",
+    "itens_julgamento": [
+      "I. As tensões geopolíticas e comerciais envolvendo grandes blocos internacionais (como OTAN e BRICS) têm repercutido sobre debates de tarifas, defesa e governança global.",
+      "II. Relatórios da Organização Mundial da Saúde (OMS) e do UNICEF alertaram para a necessidade de fortalecer as campanhas de vacinação infantil contra doenças preveníveis (como difteria, tétano e coqueluche — DTP), diante da queda ou estagnação de cobertura em diversos países.",
+      "III. A OMS anunciou em 2025 o encerramento definitivo de todos os programas mundiais de imunização por considerar todas as doenças infecciosas erradicadas."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "Apenas I.",
+      "b": "Apenas II.",
+      "c": "I e II, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): I e II. Tanto os debates tarifários/geopolíticos envolvendo OTAN e BRICS quanto os alertas da OMS/UNICEF sobre cobertura vacinal infantil (DTP) marcaram 2025. A afirmativa III é claramente falsa.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q13",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Cultura e patrimônio imaterial do Ceará (2025)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em abril de 2025, a Assembleia Legislativa do Estado do Ceará (ALECE) aprovou e o governo estadual sancionou lei que reconhece uma iguaria tradicional cearense como patrimônio histórico, cultural e imaterial (bem de destacada relevância histórica e cultural) do Estado do Ceará.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que identifica corretamente esse alimento:",
+    "alternativas": {
+      "a": "Mucunzá.",
+      "b": "Baião de dois.",
+      "c": "Pão de coco.",
+      "d": "Rabada."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Pão de coco, reconhecido pela Lei Estadual nº 19.230, de 15 de abril de 2025. Note o perfil típico da UPA de cobrar legislação cultural muito recente do próprio Ceará!",
+    "dificuldade": "dificil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q14",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades Brasil — Segurança pública e mobilidade (2025)",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em meados de 2025, uma onda de ataques a ônibus urbanos em São Paulo chamou atenção nacional e motivou diversas linhas de investigação. Avalie as proposições sobre o caso:",
+    "itens_julgamento": [
+      "I. As investigações consideraram a atuação de jovens e grupos isolados, além de eventuais retaliações ou vandalismos pontuais.",
+      "II. Os ataques foram motivados por uma decisão do governo estadual de revogar completamente toda a permissão de transporte alternativo (topics).",
+      "III. Uma das hipóteses investigadas pela polícia e noticiada pela imprensa envolveu desafios disseminados em redes sociais, incentivando atos de vandalismo e depredação sem estrutura hierárquica formal.",
+      "IV. A principal linha oficial confirmada teria sido retaliação direta pela transferência de Fernandinho Beira-Mar do presídio de Tremembé."
+    ],
+    "comando_final": "Considerando o critério QUANTIDADE DE PROPOSIÇÕES CORRETA(S), é válido afirmar que a questão possui:",
+    "alternativas": {
+      "a": "1 proposição correta.",
+      "b": "2 proposições corretas.",
+      "c": "3 proposições corretas.",
+      "d": "4 proposições corretas."
+    },
+    "gabarito": "b",
+    "comentario": "Exatamente 2 proposições estão corretas: I e III (gabarito b). As hipóteses policiais destacaram vandalismo e desafios virais em redes sociais sem comando centralizado (I e III). A II inventa uma revogação estadual total de topics e a IV erra os fatos prisionais (Fernandinho Beira-Mar é liderança do CV historicamente custodiado em presídios federais há anos, sem vínculo com Tremembé).",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q15",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Brasil — Era Vargas e redemocratização",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em 1945, marcando o fim do Estado Novo, Getúlio Vargas, antes de sua deposição, além de conceder a anistia, permitiu que os partidos políticos voltassem à legalidade. Nesse contexto de transição para a democracia, o próprio Vargas se filiou posteriormente a uma dessas novas legendas. Sendo por meio dela que, em 1950, ele disputou e venceu sua única eleição presidencial de forma democrática, consolidando seu retorno ao poder.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a assertiva que corretamente descreve a denominação do partido político considerado na citação:",
+    "alternativas": {
+      "a": "Partido Social Progressista (PSP).",
+      "b": "Partido Social Democrático (PSD).",
+      "c": "Partido Trabalhista Brasileiro (PTB).",
+      "d": "Partido Democrático Trabalhista (PDT)."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Partido Trabalhista Brasileiro (PTB). Embora o PSD também fosse ligado à base varguista (reunindo interventores/elites rurais), foi pelo PTB — focado no trabalhismo urbano e sindical — que Getúlio Vargas elegeu-se presidente em 1950 (e o PDT só foi fundado muito depois, em 1980, por Leonel Brizola).",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q16",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Atualidades e Geopolítica — OTAN (2025)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A Organização do Tratado do Atlântico Norte (OTAN), criada em 1949 para garantir a defesa coletiva de seus membros, hoje reúne 32 nações. Na reunião da aliança realizada em junho de 2025 em Haia (Holanda), o presidente americano Donald Trump criticou incisivamente uma nação-membro pela rejeição em elevar seus gastos militares até 5% do PIB até 2035, afirmando que ela seria responsabilizada nas negociações tarifárias bilaterais.",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a assertiva que corretamente identifica a nação alvo das críticas de Donald Trump nessa reunião:",
+    "alternativas": {
+      "a": "Espanha.",
+      "b": "Turquia.",
+      "c": "Grécia.",
+      "d": "Polônia."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): Espanha. Na cúpula da OTAN em Haia (junho/2025), o primeiro-ministro espanhol Pedro Sánchez recusou a meta de elevar os gastos de defesa para 5% do PIB até 2035, tornando-se alvo direto das críticas de Donald Trump.",
+    "dificuldade": "dificil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q17",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Ceará e de Icó",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Atento aos aspectos históricos relacionados ao município cearense de Icó, analise as proposições a seguir:",
+    "itens_julgamento": [
+      "I. Historicamente, Icó consolidou-se como um dos mais importantes centros comerciais e políticos do interior cearense, estrategicamente posicionada nas rotas que ligavam o litoral ao sertão, especialmente durante o ciclo do gado e do algodão. Sua função de entreposto comercial impulsionou um desenvolvimento urbano significativo.",
+      "II. Durante a grande seca de 1932, dos vários campos de concentração estabelecidos no Ceará, o campo instalado na cidade de Icó destacou-se por ter sido o maior em contingente de flagelados abrigados, estimado em torno de quinze mil pessoas."
+    ],
+    "comando_final": "É válido considerar que:",
+    "alternativas": {
+      "a": "Apenas a proposição I está correta.",
+      "b": "Apenas a proposição II está correta.",
+      "c": "As proposições I e II estão corretas.",
+      "d": "As proposições I e II estão incorretas."
+    },
+    "gabarito": "a",
+    "comentario": "A alternativa correta é (a): apenas I. Icó de fato foi um dos principais entrepostos comerciais do sertão cearense nos ciclos do gado e do algodão (I). A proposição II é falsa porque os principais e maiores campos de concentração de 1932 no Ceará foram o do Patu (Senador Pompeu), os de Fortaleza (Otávio Bonfim/Urubu), Buriti (Crato), Cariús, Ipu e Quixeramobim — não havendo em Icó o maior campo estadual.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q18",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Obras hídricas regionais — Açude Lima Campos",
+    "formato": "quantidade_corretas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Atento às particularidades relacionadas a um dos principais reservatórios hídricos do município de Icó, o açude Lima Campos, analise as proposições a seguir:",
+    "itens_julgamento": [
+      "I. Os principais tributários do açude Lima Campos são o rio Salgado, o riacho São João e o riacho Umari, sendo o riacho São João o possuidor do barramento.",
+      "II. O açude Lima Campos exerce um papel de extrema relevância na amenização da escassez pluviométrica típica da região, servindo não somente à utilização pela população do município de Icó, como também de outras cidades cearenses.",
+      "III. Construído pelo DNOCS (Departamento Nacional de Obras Contra as Secas), o açude Lima Campos foi concebido como uma política governamental voltada a amenizar os efeitos da grande seca de 1932.",
+      "IV. Destacando-se por ser o maior reservatório hídrico construído no município de Icó, o açude Lima Campos também é conhecido pela denominação de Estreito I."
+    ],
+    "comando_final": "Considerando o critério QUANTIDADE DE PROPOSIÇÕES CORRETA(S), é válido afirmar que a questão possui:",
+    "alternativas": {
+      "a": "1 proposição correta.",
+      "b": "2 proposições corretas.",
+      "c": "3 proposições corretas.",
+      "d": "4 proposições corretas."
+    },
+    "gabarito": "b",
+    "comentario": "No gabarito auditado adotado neste simulado, a alternativa indicada é (b) — 2 proposições corretas (I e III). Atenção para a prova de Orós: a banca UPA costuma cobrar detalhes técnicos de açudes locais (rio barrado, nome oficial, capacidade e ano). Lembre-se de que o Açude Lima Campos foi erguido em 1932 pela antiga IFOCS (que virou DNOCS em 1945) no riacho São João (bacia do Salgado) e também ficou conhecido como Estreito I. Para Orós, memorize: Açude Orós = Rio Jaguaribe, ~2,1 bi m³, 2º maior do CE, nome oficial JK!",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q19",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "Geopolítica — BRICS (membros e parceiros)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "O BRICS, originalmente concebido com quatro nações fundadoras, passou por expansões com novos membros plenos e também criou na Cúpula de Kazan (2024) a categoria de \"países parceiros\". Considerando essa trajetória, assinale a assertiva que identifica respectivamente: I- um exemplo de nação fundadora; II- outra nação que aderiu posteriormente como membro permanente; e III- um terceiro país que figura na condição de parceiro.",
+    "itens_julgamento": [],
+    "comando_final": "A sequência correta (I, II e III) é:",
+    "alternativas": {
+      "a": "I- Brasil, II- Indonésia, III- Colômbia.",
+      "b": "I- Rússia, II- Emirados Árabes Unidos, III- Vietnã.",
+      "c": "I- China, II- Egito, III- Etiópia.",
+      "d": "I- África do Sul, II- Irã, III- Arábia Saudita."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): Rússia (fundadora em 2009), Emirados Árabes Unidos (membro pleno desde 2024) e Vietnã (país parceiro). Erros das demais: (a) Colômbia não é país parceiro do BRICS; (c) Etiópia já é membro pleno, não apenas parceiro; (d) África do Sul ingressou em 2011 (não estava na formação inicial de 4 países: Brasil, Rússia, Índia e China).",
+    "dificuldade": "dificil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q20",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Gerais",
+    "assunto_edital": "História do Brasil — Economia colonial (açúcar e mineração)",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "A economia colonial brasileira estruturou-se em torno de ciclos produtivos distintos, como a cana-de-açúcar (séculos XVI–XVII) e a mineração (século XVIII). Assinale a alternativa que corretamente aborda aspectos comparativos entre as duas atividades:",
+    "itens_julgamento": [],
+    "comando_final": "Escolha a afirmativa verdadeira:",
+    "alternativas": {
+      "a": "As duas atividades econômicas se caracterizaram pela predominância da mão de obra escrava e pelo desenvolvimento de um vigoroso mercado interno desde o século XVI.",
+      "b": "Tanto o ciclo da cana-de-açúcar quanto o da mineração incentivaram uma sociedade marcadamente rural, com forte empecilho à mobilidade social.",
+      "c": "A mineração caracterizou-se pela ausência de latifúndios e pela predominância do trabalho assalariado livre, causando abolição precoce da escravidão em Minas Gerais.",
+      "d": "Enquanto a atividade açucareira estava predominantemente ligada ao latifúndio e a uma sociedade mais rural, a mineração estimulou a urbanização, o surgimento de camadas médias e uma maior mobilidade social relativa (embora ambas dependessem da escravidão)."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d). O ciclo do açúcar foi agrário, exportador e concentrado no engenho rural (sociedade mais estamental), enquanto a mineração no século XVIII provocou forte urbanização em Minas Gerais, diversificação de serviços (artesãos, comerciantes, profissionais liberais) e relativa mobilidade social — mantendo, porém, a base escravocrata.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q21",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Preferência em cruzamento não sinalizado",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante uma ronda de fiscalização, o agente de trânsito depara-se com um cruzamento de vias urbanas perpendiculares desprovido de semáforo, placas ou rotatória, no qual dois veículos chegam simultaneamente à interseção.",
+    "itens_julgamento": [],
+    "comando_final": "De acordo com o art. 29, III, do Código de Trânsito Brasileiro (CTB), a preferência de passagem será:",
+    "alternativas": {
+      "a": "Do veículo que trafegar em linha reta em relação ao da via transversal.",
+      "b": "Do veículo que circular na via de maior fluxo.",
+      "c": "Do veículo que sinalizar primeiro com sinal sonoro ou luminoso.",
+      "d": "Do veículo que vier pela direita do condutor."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d): regra da direita (art. 29, III, \"c\", do CTB). Em cruzamentos não sinalizados (que não envolvam rodovia nem rotatória), tem preferência o veículo que vier pela DIREITA do condutor.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q22",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Resolução CONTRAN nº 248/2007 vs nº 926/2022 (Pegadinha)",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Uma oficina mecânica depositou peças e resíduos oleosos sobre a calçada e parte da pista de rolamento, obstruindo o trânsito. Sobre o procedimento administrativo aplicável a infrações sem uso de veículo (tema associado à Resolução CONTRAN nº 248/2007 listada no edital), julgue os itens como verdadeiros (V) ou falsos (F):",
+    "itens_julgamento": [
+      "( ) A autuação de pessoa jurídica sem utilização de veículo é de competência exclusiva do DETRAN estadual.",
+      "( ) Esse tipo de infração dispensa a expedição de notificação postal ou eletrônica ao infrator antes da penalidade.",
+      "( ) A Resolução CONTRAN nº 248/2007 permanece atualmente em vigor, restrita apenas a pedestres.",
+      "( ) A Resolução CONTRAN nº 248/2007 foi expressamente revogada pela Resolução CONTRAN nº 926/2022, que hoje disciplina a matéria."
+    ],
+    "comando_final": "A sequência correta, de cima para baixo, é:",
+    "alternativas": {
+      "a": "V - F - V - F.",
+      "b": "F - V - F - V.",
+      "c": "F - F - F - V.",
+      "d": "V - V - F - F."
+    },
+    "gabarito": "c",
+    "comentario": "A sequência correta é F - F - F - V (alternativa c). ATENÇÃO MÁXIMA: essa é a pegadinha clássica repetida no edital de Orós! A Resolução CONTRAN nº 248/2007 foi REVOGADA pela Resolução CONTRAN nº 926/2022 (por isso o 3º item é falso e o 4º é verdadeiro). Além disso, órgãos municipais têm competência na sua circunscrição (1º falso) e a notificação com direito de defesa é sempre obrigatória (2º falso).",
+    "dificuldade": "dificil",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q23",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Improbidade Administrativa e Estatuto dos Servidores",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Um agente de trânsito utiliza a viatura oficial da prefeitura para resolver questão estritamente particular durante o horário de almoço. Analise as proposições jurídicas aplicáveis à conduta:",
+    "itens_julgamento": [
+      "I. As responsabilidades administrativa, civil e penal do servidor são independentes entre si, podendo cumular-se conforme a gravidade do fato.",
+      "II. Com a reforma da Lei de Improbidade Administrativa (Lei nº 14.230/2021), basta a configuração de lesão culposa ao erário para caracterizar ato de improbidade.",
+      "III. Atualmente, a configuração de ato de improbidade administrativa exige comprovação de dolo específico (vontade livre e consciente de alcançar o resultado ilícito)."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I apenas.",
+      "b": "I e II, apenas.",
+      "c": "I e III, apenas.",
+      "d": "I, II e III."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): I e III apenas. As instâncias administrativa, cível e penal são independentes (I). A II é falsa porque a Lei nº 14.230/2021 EXTINGUIU a improbidade culposa, exigindo dolo específico em todas as modalidades (III).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q24",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Uso das faixas de trânsito e ultrapassagem",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em uma avenida de múltiplas faixas no mesmo sentido, um condutor trafega lentamente na faixa mais à esquerda, prejudicando o fluxo viário.",
+    "itens_julgamento": [],
+    "comando_final": "Segundo as normas gerais de circulação do art. 29, IV, do CTB, assinale a alternativa correta:",
+    "alternativas": {
+      "a": "O condutor pode escolher livremente qualquer faixa em baixa velocidade por conveniência pessoal.",
+      "b": "As faixas da esquerda são destinadas à ultrapassagem e ao deslocamento dos veículos de maior velocidade; veículos lentos devem trafegar pelas faixas da direita.",
+      "c": "A ultrapassagem pela direita é sempre permitida em qualquer situação.",
+      "d": "O transporte coletivo tem prioridade exclusiva nas faixas mais à esquerda em todas as vias brasileiras."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b). O art. 29, IV, do CTB determina que, quando uma pista de rolamento comportar várias faixas de circulação no mesmo sentido, as da direita destinam-se aos veículos mais lentos e de maior porte (quando não houver faixa especial), e as da esquerda destinam-se à ultrapassagem e aos veículos de maior velocidade.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q25",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Prevalência da sinalização",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Em uma interseção com semáforo operando em amarelo intermitente, placas de regulamentação (PARE / Dê a Preferência) e presença de um agente de trânsito orientando o fluxo, julgue as afirmativas como verdadeiras (V) ou falsas (F):",
+    "itens_julgamento": [
+      "( ) A luz amarela intermitente no semáforo indica obrigatoriamente que a via tornou-se de sentido único.",
+      "( ) As ordens do agente de trânsito prevalecem sobre as normas de circulação e outros sinais.",
+      "( ) Havendo semáforo intermitente e placa de regulamentação, a placa nunca precisa ser observada.",
+      "( ) As placas de advertência têm finalidade de alertar sobre condições perigosas na via, não constituindo proibição direta por si sós."
+    ],
+    "comando_final": "A sequência correta, de cima para baixo, é:",
+    "alternativas": {
+      "a": "V - V - F - F.",
+      "b": "F - F - V - V.",
+      "c": "V - F - F - V.",
+      "d": "F - V - F - V."
+    },
+    "gabarito": "d",
+    "comentario": "A sequência correta é F - V - F - V (alternativa d). (F) Amarelo intermitente alerta o condutor a reduzir a velocidade e redobrar a atenção. (V) Ordens do agente têm prevalência máxima (art. 89, I, CTB). (F) Semáforo em modo intermitente não anula placas nem regras de preferência. (V) Placas de advertência (amarelas) alertam sobre riscos potenciais, diferentemente das placas de regulamentação.",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q26",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Registro, CRV, CRLV-e e transferência",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Sobre o registro, licenciamento anual e transferência de propriedade de veículos no Código de Trânsito Brasileiro, analise as afirmativas:",
+    "itens_julgamento": [
+      "I. A alteração de qualquer característica original do veículo, como a sua cor, exige a expedição de um novo Certificado de Registro de Veículo (CRV), sendo obrigatória a regularização prévia junto ao órgão de trânsito para a legalidade da circulação.",
+      "II. O licenciamento anual do veículo é condicionado à aprovação prévia em inspeção de segurança veicular para todas as categorias de veículos automotores, sendo o comprovante de inspeção um documento de porte obrigatório, juntamente com o CRLV-e.",
+      "III. No caso de transferência de propriedade, o novo adquirente do veículo dispõe de um prazo de 60 (sessenta) dias, a contar da data da transação, para adotar todas as providências necessárias à efetivação da expedição do novo Certificado de Registro de Veículo."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I e III, apenas.",
+      "b": "I apenas.",
+      "c": "I, II e III.",
+      "d": "II apenas."
+    },
+    "gabarito": "b",
+    "comentario": "A alternativa correta é (b): I apenas. A alteração de característica exige novo CRV (art. 123, III). A II é falsa porque não há exigência geral de porte obrigatório de comprovante de inspeção veicular para todas as categorias. A III é pegadinha clássica: o prazo para transferência de propriedade é de 30 (trinta) dias (art. 123, § 1º), e NÃO 60 dias!",
+    "dificuldade": "media",
+    "alerta_banca": true
+  },
+  {
+    "id": "UPA-ICO-2025-Q27",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "CTB — Penalidades e medidas administrativas",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante uma operação de fiscalização, um agente de trânsito aborda um veículo e constata duas irregularidades distintas: o condutor não utiliza o cinto de segurança e um dos pneus está em péssimo estado de conservação (\"careca\"). Com base no que dispõe o CTB sobre o processo punitivo, assinale a alternativa correta:",
+    "itens_julgamento": [],
+    "comando_final": "Qual afirmação descreve corretamente a atuação prevista no CTB?",
+    "alternativas": {
+      "a": "Atribuir o fator multiplicador a uma multa gravíssima é uma penalidade adicional e autônoma, aplicada cumulativamente com suspensão do direito de dirigir em todo caso.",
+      "b": "A suspensão do direito de dirigir por pontos ocorre invariavelmente ao atingir 20 pontos em 12 meses, independentemente da gravidade das infrações.",
+      "c": "Aplicar a penalidade de advertência por escrito é ato discricionário do agente de trânsito diretamente na via para infrações leves ou médias.",
+      "d": "Determinar a retenção do veículo até a sanação da irregularidade é uma medida administrativa cabível para a infração de conduzir veículo em mau estado de conservação, sendo aplicada pelo agente na abordagem, sem prejuízo da penalidade de multa."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d). A retenção do veículo até regularização é MEDIDA ADMINISTRATIVA (art. 269, I), executada pelo agente na abordagem. Erros das demais: (a) fator multiplicador não é penalidade autônoma; (b) a pontuação é escalonada em 20/30/40 pontos desde a Lei nº 14.071/2020; (c) advertência por escrito é PENALIDADE aplicada pela autoridade de trânsito (não pelo agente na via).",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q28",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Relação Interpessoal no Ambiente de Trabalho",
+    "formato": "verdadeiro_falso",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Durante reuniões de planejamento de uma equipe de Agentes de Trânsito, um agente mais experiente interrompe os colegas com rispidez e deboche, gerando hostilidade. Sobre estratégias de relacionamento interpessoal aplicáveis ao caso, marque V para verdadeiro e F para falso:",
+    "itens_julgamento": [
+      "( ) A comunicação assertiva caracteriza-se pela expressão direta e honesta de opiniões e necessidades, sempre respeitando os direitos e sentimentos dos outros, diferenciando-se da agressividade.",
+      "( ) No gerenciamento de conflitos, a estratégia de \"acomodação\" (ceder consistentemente ao outro) é considerada a mais eficaz a longo prazo para garantir harmonia permanente.",
+      "( ) A técnica de feedback \"sanduíche\" (elogio-crítica-elogio) é universalmente recomendada por especialistas, pois assegura que o receptor nunca fique desmotivado.",
+      "( ) O desenvolvimento de \"rapport\" (conexão de confiança e entendimento mútuo) é fundamental para o trabalho em equipe, facilitando a comunicação aberta e a cooperação."
+    ],
+    "comando_final": "A sequência correta é:",
+    "alternativas": {
+      "a": "F - F - V - V.",
+      "b": "V - F - F - F.",
+      "c": "V - V - V - V.",
+      "d": "V - F - F - V."
+    },
+    "gabarito": "d",
+    "comentario": "A sequência correta é V - F - F - V (alternativa d). Comunicação assertiva (V) e rapport (V) fortalecem a segurança psicológica da equipe. Já a acomodação contínua (F) apenas suprime conflitos e gera ressentimento; e o feedback sanduíche (F) NÃO é universalmente recomendado nem garante motivação — críticos apontam que pode diluir ou mascarar a mensagem corretiva.",
+    "dificuldade": "media",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q29",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Ética e Cidadania no Serviço Público",
+    "formato": "direta",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Ao abordar um veículo por manobra proibida, o agente constata que o condutor é um empresário de grande influência política na cidade, que sugere veladamente que a autuação poderia gerar \"complicações desnecessárias\".",
+    "itens_julgamento": [],
+    "comando_final": "Assinale a alternativa que descreve corretamente o princípio orientador para a conduta do agente:",
+    "alternativas": {
+      "a": "A ética profissional corresponde aos valores morais particulares do servidor, permitindo flexibilizar a lei por conveniência subjetiva.",
+      "b": "O exercício da cidadania pelo agente esgota-se nas atribuições punitivas, não lhe cabendo educar ou orientar cidadãos.",
+      "c": "A conduta deve pautar-se pelo princípio da impessoalidade, tratando todos com isonomia, sem conceder privilégios em razão de posição social, poder ou relações pessoais.",
+      "d": "O princípio da eficiência legitima relevar infrações para evitar atrito institucional e otimizar resultados práticos."
+    },
+    "gabarito": "c",
+    "comentario": "A alternativa correta é (c): Princípio da Impessoalidade (art. 37 da CF). Todos devem ser tratados com isonomia perante a lei, prevalecendo sempre o interesse público sobre influências políticas, prestígio social ou interesses pessoais.",
+    "dificuldade": "facil",
+    "alerta_banca": false
+  },
+  {
+    "id": "UPA-ICO-2025-Q30",
+    "origem": "Prova Real - Icó/CE (2025)",
+    "banca": "Universidade Patativa do Assaré",
+    "disciplina": "Conhecimentos Específicos",
+    "assunto_edital": "Noções de Informática Básica",
+    "formato": "proposicoes_romanas",
+    "texto_base_id": null,
+    "imagem": null,
+    "enunciado": "Sobre ferramentas digitais usadas diariamente no setor administrativo (armazenamento em nuvem, segurança contra golpes e planilhas eletrônicas), analise as afirmativas:",
+    "itens_julgamento": [
+      "I. Ao utilizar um serviço de armazenamento em nuvem com sincronização (como OneDrive ou Google Drive), a exclusão de um arquivo na pasta local do computador não afeta a versão na nuvem, que permanece como cópia imutável.",
+      "II. O phishing é um tipo de fraude eletrônica que utiliza engenharia social, na qual o criminoso se passa por entidade confiável para induzir o usuário a revelar credenciais e senhas.",
+      "III. Em uma planilha eletrônica, para buscar o nome de um condutor a partir do número da CNH usando PROCV (VLOOKUP), a coluna dos nomes deve estar posicionada à esquerda da coluna com os números da CNH."
+    ],
+    "comando_final": "Estão corretas:",
+    "alternativas": {
+      "a": "I apenas.",
+      "b": "I, II e III.",
+      "c": "I e III, apenas.",
+      "d": "II apenas."
+    },
+    "gabarito": "d",
+    "comentario": "A alternativa correta é (d): II apenas. Phishing é fraude de engenharia social para roubar dados (II correta). A I é falsa porque a sincronização bidirecional espelha a exclusão local na nuvem (enviando o arquivo à lixeira da nuvem). A III é falsa porque no PROCV a coluna do VALOR PROCURADO (número da CNH) deve estar à ESQUERDA da coluna de retorno (nome do condutor).",
+    "dificuldade": "media",
+    "alerta_banca": true
+  }
+]

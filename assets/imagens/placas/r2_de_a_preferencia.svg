@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 240" role="img" aria-labelledby="title desc">
+  <title id="title">Placa R-2 — Dê a Preferência</title>
+  <desc id="desc">Placa de regulamentação em formato de triângulo equilátero invertido, fundo branco e larga borda vermelha.</desc>
+  <rect width="260" height="240" fill="#f8fafc" rx="16"/>
+  <polygon points="24,28 236,28 130,214" fill="#ffffff" stroke="#c81e1e" stroke-width="26" stroke-linejoin="round"/>
+  <polygon points="24,28 236,28 130,214" fill="none" stroke="#991b1b" stroke-width="1.5" stroke-linejoin="round" opacity="0.25"/>
+</svg>

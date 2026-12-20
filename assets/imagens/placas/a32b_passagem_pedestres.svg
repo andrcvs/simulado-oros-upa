@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 260 260" role="img" aria-labelledby="title desc">
+  <title id="title">Placa A-32b — Passagem Sinalizada de Pedestres</title>
+  <desc id="desc">Placa de advertência em formato losangular amarelo com borda preta, silhueta de pedestre atravessando e marcas de faixa de pedestres.</desc>
+  <rect width="260" height="260" fill="#f8fafc" rx="16"/>
+  <polygon points="130,14 246,130 130,246 14,130" fill="#facc15" stroke="#111827" stroke-width="10" stroke-linejoin="round"/>
+  <polygon points="130,28 232,130 130,232 28,130" fill="none" stroke="#111827" stroke-width="2.5" stroke-linejoin="round"/>
+  <!-- Pedestre estilizado -->
+  <circle cx="136" cy="78" r="11" fill="#111827"/>
+  <path d="M132,92 L122,126 L108,166 L118,170 L132,134 L144,148 L152,172 L162,168 L152,140 L140,124 L146,104 L162,118 L168,110 L148,92 Z" fill="#111827"/>
+  <path d="M126,98 L108,114 L114,122 L130,108 Z" fill="#111827"/>
+  <!-- Faixa de pedestres em perspectiva -->
+  <g fill="#111827">
+    <polygon points="78,176 92,176 86,188 70,188"/>
+    <polygon points="100,176 114,176 110,188 94,188"/>
+    <polygon points="122,176 138,176 138,188 120,188"/>
+    <polygon points="146,176 160,176 166,188 150,188"/>
+    <polygon points="168,176 182,176 190,188 174,188"/>
+  </g>
+</svg>
